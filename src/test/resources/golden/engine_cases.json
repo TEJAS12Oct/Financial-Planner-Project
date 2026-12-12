@@ -1,0 +1,4060 @@
+{
+  "captured_at": "2026-12-12",
+  "note": "Expected engine results for synthetic data. generated_at is blanked; customer age depends on captured_at.",
+  "cases": [
+    {
+      "name": "bad_email",
+      "request": {
+        "goal_selection_mode": "short",
+        "full_name": "Sample User",
+        "contact": "9000000001",
+        "email": "not-an-email",
+        "dob": "15/03/1990",
+        "city": "Sample City",
+        "marital_status": "single",
+        "dependents": "0",
+        "children_count": "0",
+        "spouse_income": "0",
+        "risk_appetite": "medium",
+        "investment_experience": "Intermediate",
+        "existing_life_term": "no",
+        "existing_health": "no",
+        "existing_critical": "no",
+        "existing_personal": "no",
+        "existing_life_term_cover": "0",
+        "existing_health_cover": "0",
+        "existing_critical_cover": "0",
+        "existing_personal_cover": "0",
+        "monthly_income": "100000",
+        "monthly_expenses": "40000",
+        "monthly_savings": "30000",
+        "selected_goals_json": [
+          {
+            "key": "car_purchase",
+            "label": "Car Purchase",
+            "type": "short",
+            "timeline": "3 Years",
+            "amount": 1000000,
+            "years": 3
+          }
+        ]
+      },
+      "validation_error": "email must be valid",
+      "response": {
+        "success": true,
+        "data": {
+          "common_recommendations": [
+            "If current savings are lower than the required SIP, either extend the timeline or increase monthly income/surplus as shown in the feasibility analysis.",
+            "Review all goal values at least once every year and update them for inflation, income changes and family changes.",
+            "Use annual step-up SIP whenever income increases instead of keeping the same contribution for many years.",
+            "If any plan feels heavy on the current budget, you may review the Achievable Timeline, adjust it gradually, and continue the plan comfortably as your monthly surplus improves.",
+            "Control non-essential expenses and redirect the saved amount toward your priority financial goals.",
+            "Keep emergency fund and insurance protection separate from lifestyle purchases and long-term wealth goals."
+          ],
+          "common_recommendations_subtitle": "Action points based on your current financial position and selected goals",
+          "common_recommendations_title": "Tejas Priority Recommendations",
+          "company_contact": {
+            "brand": "Tejas"
+          },
+          "customer": {
+            "age": 36,
+            "city": "Sample City",
+            "contact": "9000000001",
+            "email": "not-an-email",
+            "full_name": "Sample User",
+            "monthly_expenses": "₹40,000",
+            "monthly_income": "₹1,00,000",
+            "monthly_savings": "₹30,000",
+            "name": "Sample User"
+          },
+          "database_status": {
+            "id": 0,
+            "saved": false,
+            "report_pdf_url": "",
+            "report_pdf_path": "",
+            "message": "Calculated by Tejas Planning Engine; persistence follows API processing"
+          },
+          "email_status": {
+            "message": "Email delivery is handled after report persistence/PDF generation",
+            "provider": "tejas_mailer",
+            "sent": false
+          },
+          "generated_at": "",
+          "goal_type_engine": true,
+          "insurance_investment": {
+            "asset_allocation": {
+              "Debt": "30%",
+              "Equity": "60%",
+              "Gold / Alternatives": "10%"
+            },
+            "gap_summary": {
+              "Gap Status": "Action Required",
+              "Total Existing Cover": "₹0",
+              "Total Protection Gap": "₹1,98,00,000",
+              "Total Recommended Cover": "₹1,98,00,000",
+              "gap_value": 19800000
+            },
+            "insurance_gap_rows": [
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Life / Term Insurance",
+                "Protection Gap": "₹1,20,00,000",
+                "Recommended Cover": "₹1,20,00,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Health Insurance",
+                "Protection Gap": "₹6,00,000",
+                "Recommended Cover": "₹6,00,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Critical Illness Insurance",
+                "Protection Gap": "₹12,00,000",
+                "Recommended Cover": "₹12,00,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Personal Accident Insurance",
+                "Protection Gap": "₹60,00,000",
+                "Recommended Cover": "₹60,00,000"
+              }
+            ],
+            "interpretation": [
+              "Family definition considered: Self.",
+              "Total members considered for protection planning: 1.",
+              "Total family monthly income considered: ₹1,00,000.",
+              "Total recommended insurance cover across protection areas: ₹1,98,00,000.",
+              "Total existing insurance cover entered by customer: ₹0.",
+              "Total Tejas identified protection gap: ₹1,98,00,000.",
+              "Monthly surplus considered for investment planning: ₹60,000.",
+              "Asset allocation is based on selected risk appetite: Medium."
+            ],
+            "investment_rows": [
+              {
+                "Investment Bucket": "Emergency Fund",
+                "Monthly Allocation": "₹12,000",
+                "Purpose": "Safety and liquidity",
+                "Suggested Product Type": "Liquid fund / Sweep FD"
+              },
+              {
+                "Investment Bucket": "Goal SIP",
+                "Monthly Allocation": "₹30,000",
+                "Purpose": "Goal funding",
+                "Suggested Product Type": "Diversified SIP portfolio"
+              },
+              {
+                "Investment Bucket": "Long-term Wealth SIP",
+                "Monthly Allocation": "₹18,000",
+                "Purpose": "Long-term wealth creation",
+                "Suggested Product Type": "60% Equity, 30% Debt, 10% Gold"
+              }
+            ]
+          },
+          "pdf_status": {
+            "saved": false,
+            "report_pdf_url": "",
+            "report_pdf_path": ""
+          },
+          "priority_roadmap": [
+            "Car Purchase: target 3 Years, required monthly contribution ₹27,820"
+          ],
+          "report_pdf_path": "",
+          "report_pdf_url": "",
+          "reports": [
+            {
+              "type": "short",
+              "title": "Car Purchase",
+              "priority": "High",
+              "sub_title": "Car Purchase",
+              "recommendations": [
+                "Review the goal amount and 6.00% inflation assumption annually.",
+                "Maintain the required contribution and review progress at least annually."
+              ],
+              "summary_title": "Goal Summary",
+              "summary": {
+                "goal_name": "Car Purchase",
+                "goal_type": "Short-Term Goal",
+                "target_amount": "₹10,00,000",
+                "target_horizon": "3 Years",
+                "timeline": "3 Years"
+              },
+              "assumptions": {
+                "expected_return": "11% p.a.",
+                "inflation_used": "6% p.a.",
+                "planning_style": "Goal based SIP planning"
+              },
+              "feasibility": {
+                "title": "Tejas Planning \u0026 Income Gap Analysis",
+                "ai_advisory_note": "Congratulations! Your current monthly savings are sufficient to achieve this goal within the selected timeline. Maintain your current savings plan to stay on track toward your goal.",
+                "achievable_timeline_with_savings": "3 Years",
+                "current_monthly_savings": "₹30,000",
+                "extra_time_required": "No extra time required",
+                "required_monthly_income": "₹67,820",
+                "selected_timeline": "3 Years"
+              },
+              "table": [
+                {
+                  "goal": "Car Purchase",
+                  "goal_type": "Short-Term Goal",
+                  "future_corpus_needed": "₹11,91,016",
+                  "lumpsum_needed_today": "₹8,70,861",
+                  "monthly_saving_required": "₹27,820",
+                  "years_months_left": "3 Years"
+                }
+              ]
+            }
+          ],
+          "score": {
+            "value": 75,
+            "label": "High"
+          },
+          "summary": {
+            "points": [
+              "Total monthly income is ₹1,00,000, giving this report its main cashflow base.",
+              "Monthly expenses are ₹40,000 and monthly savings are ₹30,000, and remaining funds are ₹30,000.",
+              "Current position is assessed as High.",
+              "1 selected goal(s) are calculated by the Tejas Planning Engine using the applicable goal assumptions.",
+              "Savings ratio is 30.0% and expense ratio is 40.0% of monthly income."
+            ],
+            "title": "Customer Financial Snapshot"
+          }
+        },
+        "message": "Financial plan calculated successfully by Tejas Planning Engine"
+      }
+    },
+    {
+      "name": "bad_years_type",
+      "request": {
+        "goal_selection_mode": "create_your_own",
+        "full_name": "Sample User",
+        "contact": "9000000001",
+        "email": "sample.user@example.com",
+        "dob": "15/03/1990",
+        "city": "Sample City",
+        "marital_status": "single",
+        "dependents": "0",
+        "children_count": "0",
+        "spouse_income": "0",
+        "risk_appetite": "medium",
+        "investment_experience": "Intermediate",
+        "existing_life_term": "no",
+        "existing_health": "no",
+        "existing_critical": "no",
+        "existing_personal": "no",
+        "existing_life_term_cover": "0",
+        "existing_health_cover": "0",
+        "existing_critical_cover": "0",
+        "existing_personal_cover": "0",
+        "monthly_income": "100000",
+        "monthly_expenses": "40000",
+        "monthly_savings": "30000",
+        "selected_goals_json": [
+          {
+            "key": "car_purchase",
+            "label": "Car Purchase",
+            "type": "short",
+            "amount": 1000000,
+            "years": "three"
+          }
+        ]
+      },
+      "unmarshal_error": "selected_goals_json must be a JSON array or stringified JSON array: years must be a whole number or an empty string"
+    },
+    {
+      "name": "cashflow_exceeds",
+      "request": {
+        "goal_selection_mode": "create_your_own",
+        "full_name": "Sample User",
+        "contact": "9000000001",
+        "email": "sample.user@example.com",
+        "dob": "15/03/1990",
+        "city": "Sample City",
+        "marital_status": "single",
+        "dependents": "0",
+        "children_count": "0",
+        "spouse_income": "0",
+        "risk_appetite": "medium",
+        "investment_experience": "Intermediate",
+        "existing_life_term": "no",
+        "existing_health": "no",
+        "existing_critical": "no",
+        "existing_personal": "no",
+        "existing_life_term_cover": "0",
+        "existing_health_cover": "0",
+        "existing_critical_cover": "0",
+        "existing_personal_cover": "0",
+        "monthly_income": "50000",
+        "monthly_expenses": "40000",
+        "monthly_savings": "30000",
+        "selected_goals_json": [
+          {
+            "key": "car_purchase",
+            "label": "Car Purchase",
+            "type": "short",
+            "timeline": "3 Years",
+            "amount": 1000000,
+            "years": 3
+          }
+        ]
+      },
+      "validation_error": "monthly_expenses plus monthly_savings cannot be greater than monthly_income",
+      "response": {
+        "success": true,
+        "data": {
+          "common_recommendations": [
+            "If current savings are lower than the required SIP, either extend the timeline or increase monthly income/surplus as shown in the feasibility analysis.",
+            "Review all goal values at least once every year and update them for inflation, income changes and family changes.",
+            "Use annual step-up SIP whenever income increases instead of keeping the same contribution for many years.",
+            "If any plan feels heavy on the current budget, you may review the Achievable Timeline, adjust it gradually, and continue the plan comfortably as your monthly surplus improves.",
+            "Control non-essential expenses and redirect the saved amount toward your priority financial goals.",
+            "Keep emergency fund and insurance protection separate from lifestyle purchases and long-term wealth goals."
+          ],
+          "common_recommendations_subtitle": "Action points based on your current financial position and selected goals",
+          "common_recommendations_title": "Tejas Priority Recommendations",
+          "company_contact": {
+            "brand": "Tejas"
+          },
+          "customer": {
+            "age": 36,
+            "city": "Sample City",
+            "contact": "9000000001",
+            "email": "sample.user@example.com",
+            "full_name": "Sample User",
+            "monthly_expenses": "₹40,000",
+            "monthly_income": "₹50,000",
+            "monthly_savings": "₹30,000",
+            "name": "Sample User"
+          },
+          "database_status": {
+            "id": 0,
+            "saved": false,
+            "report_pdf_url": "",
+            "report_pdf_path": "",
+            "message": "Calculated by Tejas Planning Engine; persistence follows API processing"
+          },
+          "email_status": {
+            "message": "Email delivery is handled after report persistence/PDF generation",
+            "provider": "tejas_mailer",
+            "sent": false
+          },
+          "generated_at": "",
+          "goal_type_engine": true,
+          "insurance_investment": {
+            "asset_allocation": {
+              "Debt": "30%",
+              "Equity": "60%",
+              "Gold / Alternatives": "10%"
+            },
+            "gap_summary": {
+              "Gap Status": "Action Required",
+              "Total Existing Cover": "₹0",
+              "Total Protection Gap": "₹1,01,00,000",
+              "Total Recommended Cover": "₹1,01,00,000",
+              "gap_value": 10100000
+            },
+            "insurance_gap_rows": [
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Life / Term Insurance",
+                "Protection Gap": "₹60,00,000",
+                "Recommended Cover": "₹60,00,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Health Insurance",
+                "Protection Gap": "₹5,00,000",
+                "Recommended Cover": "₹5,00,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Critical Illness Insurance",
+                "Protection Gap": "₹6,00,000",
+                "Recommended Cover": "₹6,00,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Personal Accident Insurance",
+                "Protection Gap": "₹30,00,000",
+                "Recommended Cover": "₹30,00,000"
+              }
+            ],
+            "interpretation": [
+              "Family definition considered: Self.",
+              "Total members considered for protection planning: 1.",
+              "Total family monthly income considered: ₹50,000.",
+              "Total recommended insurance cover across protection areas: ₹1,01,00,000.",
+              "Total existing insurance cover entered by customer: ₹0.",
+              "Total Tejas identified protection gap: ₹1,01,00,000.",
+              "Monthly surplus considered for investment planning: ₹10,000.",
+              "Asset allocation is based on selected risk appetite: Medium."
+            ],
+            "investment_rows": [
+              {
+                "Investment Bucket": "Emergency Fund",
+                "Monthly Allocation": "₹2,000",
+                "Purpose": "Safety and liquidity",
+                "Suggested Product Type": "Liquid fund / Sweep FD"
+              },
+              {
+                "Investment Bucket": "Goal SIP",
+                "Monthly Allocation": "₹5,000",
+                "Purpose": "Goal funding",
+                "Suggested Product Type": "Diversified SIP portfolio"
+              },
+              {
+                "Investment Bucket": "Long-term Wealth SIP",
+                "Monthly Allocation": "₹3,000",
+                "Purpose": "Long-term wealth creation",
+                "Suggested Product Type": "60% Equity, 30% Debt, 10% Gold"
+              }
+            ]
+          },
+          "pdf_status": {
+            "saved": false,
+            "report_pdf_url": "",
+            "report_pdf_path": ""
+          },
+          "priority_roadmap": [
+            "Car Purchase: target 3 Years, required monthly contribution ₹27,820"
+          ],
+          "report_pdf_path": "",
+          "report_pdf_url": "",
+          "reports": [
+            {
+              "type": "short",
+              "title": "Car Purchase",
+              "priority": "High",
+              "sub_title": "Car Purchase",
+              "recommendations": [
+                "Review the goal amount and 6.00% inflation assumption annually.",
+                "Maintain the required contribution and review progress at least annually."
+              ],
+              "summary_title": "Goal Summary",
+              "summary": {
+                "goal_name": "Car Purchase",
+                "goal_type": "Short-Term Goal",
+                "target_amount": "₹10,00,000",
+                "target_horizon": "3 Years",
+                "timeline": "3 Years"
+              },
+              "assumptions": {
+                "expected_return": "11% p.a.",
+                "inflation_used": "6% p.a.",
+                "planning_style": "Goal based SIP planning"
+              },
+              "feasibility": {
+                "title": "Tejas Planning \u0026 Income Gap Analysis",
+                "ai_advisory_note": "Congratulations! Your current monthly savings are sufficient to achieve this goal within the selected timeline. Maintain your current savings plan to stay on track toward your goal.",
+                "achievable_timeline_with_savings": "3 Years",
+                "current_monthly_savings": "₹30,000",
+                "extra_time_required": "No extra time required",
+                "required_monthly_income": "₹67,820",
+                "selected_timeline": "3 Years"
+              },
+              "table": [
+                {
+                  "goal": "Car Purchase",
+                  "goal_type": "Short-Term Goal",
+                  "future_corpus_needed": "₹11,91,016",
+                  "lumpsum_needed_today": "₹8,70,861",
+                  "monthly_saving_required": "₹27,820",
+                  "years_months_left": "3 Years"
+                }
+              ]
+            }
+          ],
+          "score": {
+            "value": 65,
+            "label": "Average"
+          },
+          "summary": {
+            "points": [
+              "Total monthly income is ₹50,000, giving this report its main cashflow base.",
+              "Monthly expenses are ₹40,000 and monthly savings are ₹30,000, and remaining funds are ₹0.",
+              "Current position is assessed as Average.",
+              "1 selected goal(s) are calculated by the Tejas Planning Engine using the applicable goal assumptions.",
+              "Savings ratio is 60.0% and expense ratio is 80.0% of monthly income."
+            ],
+            "title": "Customer Financial Snapshot"
+          }
+        },
+        "message": "Financial plan calculated successfully by Tejas Planning Engine"
+      }
+    },
+    {
+      "name": "custom_assumptions",
+      "request": {
+        "goal_selection_mode": "create_your_own",
+        "full_name": "Sample User",
+        "contact": "9000000001",
+        "email": "sample.user@example.com",
+        "dob": "15/03/1990",
+        "city": "Sample City",
+        "marital_status": "single",
+        "dependents": "0",
+        "children_count": "0",
+        "spouse_income": "0",
+        "risk_appetite": "medium",
+        "investment_experience": "Intermediate",
+        "existing_life_term": "no",
+        "existing_health": "no",
+        "existing_critical": "no",
+        "existing_personal": "no",
+        "existing_life_term_cover": "0",
+        "existing_health_cover": "0",
+        "existing_critical_cover": "0",
+        "existing_personal_cover": "0",
+        "monthly_income": "100000",
+        "monthly_expenses": "40000",
+        "monthly_savings": "30000",
+        "retirement_inflation": "7",
+        "retirement_pre_return": "13",
+        "retirement_post_return": "8",
+        "wealth_inflation": "5",
+        "wealth_sip_return": "14",
+        "wealth_lumpsum_return": "11",
+        "generic_goal_inflation": "8",
+        "generic_goal_sip_return": "9",
+        "generic_goal_lumpsum_return": "7",
+        "selected_goals_json": [
+          {
+            "key": "retirement",
+            "label": "Retirement Planning",
+            "type": "long",
+            "timeline": "21 Years",
+            "amount": 15000000,
+            "years": 21
+          },
+          {
+            "key": "wealth",
+            "label": "Wealth Creation",
+            "type": "long",
+            "timeline": "20 Years",
+            "amount": 5000000,
+            "years": 20
+          },
+          {
+            "key": "home_purchase",
+            "label": "Home Purchase / Home Upgrade",
+            "type": "short",
+            "timeline": "5 Years",
+            "amount": 4000000,
+            "years": 5
+          }
+        ]
+      },
+      "response": {
+        "success": true,
+        "data": {
+          "common_recommendations": [
+            "If current savings are lower than the required SIP, either extend the timeline or increase monthly income/surplus as shown in the feasibility analysis.",
+            "Review all goal values at least once every year and update them for inflation, income changes and family changes.",
+            "Use annual step-up SIP whenever income increases instead of keeping the same contribution for many years.",
+            "If any plan feels heavy on the current budget, you may review the Achievable Timeline, adjust it gradually, and continue the plan comfortably as your monthly surplus improves.",
+            "Control non-essential expenses and redirect the saved amount toward your priority financial goals.",
+            "Keep emergency fund and insurance protection separate from lifestyle purchases and long-term wealth goals."
+          ],
+          "common_recommendations_subtitle": "Action points based on your current financial position and selected goals",
+          "common_recommendations_title": "Tejas Priority Recommendations",
+          "company_contact": {
+            "brand": "Tejas"
+          },
+          "customer": {
+            "age": 36,
+            "city": "Sample City",
+            "contact": "9000000001",
+            "email": "sample.user@example.com",
+            "full_name": "Sample User",
+            "monthly_expenses": "₹40,000",
+            "monthly_income": "₹1,00,000",
+            "monthly_savings": "₹30,000",
+            "name": "Sample User"
+          },
+          "database_status": {
+            "id": 0,
+            "saved": false,
+            "report_pdf_url": "",
+            "report_pdf_path": "",
+            "message": "Calculated by Tejas Planning Engine; persistence follows API processing"
+          },
+          "email_status": {
+            "message": "Email delivery is handled after report persistence/PDF generation",
+            "provider": "tejas_mailer",
+            "sent": false
+          },
+          "generated_at": "",
+          "goal_type_engine": true,
+          "insurance_investment": {
+            "asset_allocation": {
+              "Debt": "30%",
+              "Equity": "60%",
+              "Gold / Alternatives": "10%"
+            },
+            "gap_summary": {
+              "Gap Status": "Action Required",
+              "Total Existing Cover": "₹0",
+              "Total Protection Gap": "₹1,98,00,000",
+              "Total Recommended Cover": "₹1,98,00,000",
+              "gap_value": 19800000
+            },
+            "insurance_gap_rows": [
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Life / Term Insurance",
+                "Protection Gap": "₹1,20,00,000",
+                "Recommended Cover": "₹1,20,00,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Health Insurance",
+                "Protection Gap": "₹6,00,000",
+                "Recommended Cover": "₹6,00,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Critical Illness Insurance",
+                "Protection Gap": "₹12,00,000",
+                "Recommended Cover": "₹12,00,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Personal Accident Insurance",
+                "Protection Gap": "₹60,00,000",
+                "Recommended Cover": "₹60,00,000"
+              }
+            ],
+            "interpretation": [
+              "Family definition considered: Self.",
+              "Total members considered for protection planning: 1.",
+              "Total family monthly income considered: ₹1,00,000.",
+              "Total recommended insurance cover across protection areas: ₹1,98,00,000.",
+              "Total existing insurance cover entered by customer: ₹0.",
+              "Total Tejas identified protection gap: ₹1,98,00,000.",
+              "Monthly surplus considered for investment planning: ₹60,000.",
+              "Asset allocation is based on selected risk appetite: Medium."
+            ],
+            "investment_rows": [
+              {
+                "Investment Bucket": "Emergency Fund",
+                "Monthly Allocation": "₹12,000",
+                "Purpose": "Safety and liquidity",
+                "Suggested Product Type": "Liquid fund / Sweep FD"
+              },
+              {
+                "Investment Bucket": "Goal SIP",
+                "Monthly Allocation": "₹30,000",
+                "Purpose": "Goal funding",
+                "Suggested Product Type": "Diversified SIP portfolio"
+              },
+              {
+                "Investment Bucket": "Long-term Wealth SIP",
+                "Monthly Allocation": "₹18,000",
+                "Purpose": "Long-term wealth creation",
+                "Suggested Product Type": "60% Equity, 30% Debt, 10% Gold"
+              }
+            ]
+          },
+          "pdf_status": {
+            "saved": false,
+            "report_pdf_url": "",
+            "report_pdf_path": ""
+          },
+          "priority_roadmap": [
+            "Retirement Planning: target 21 Years, required monthly contribution ₹47,176",
+            "Wealth Creation: target 20 Years, required monthly contribution ₹10,078",
+            "Home Purchase / Home Upgrade: target 5 Years, required monthly contribution ₹66,705"
+          ],
+          "report_pdf_path": "",
+          "report_pdf_url": "",
+          "reports": [
+            {
+              "type": "long",
+              "title": "Retirement Planning",
+              "priority": "High",
+              "sub_title": "Retirement Planning",
+              "recommendations": [
+                "Review the goal amount and 7.00% inflation assumption annually.",
+                "Increase monthly surplus or extend the selected timeline."
+              ],
+              "summary_title": "Goal Summary",
+              "summary": {
+                "goal_name": "Retirement Planning",
+                "goal_type": "Long-Term Goal",
+                "target_amount": "₹1,50,00,000",
+                "target_horizon": "21 Years",
+                "timeline": "21 Years"
+              },
+              "assumptions": {
+                "expected_return": "13% p.a.",
+                "inflation_used": "7% p.a.",
+                "planning_style": "Goal based SIP planning"
+              },
+              "feasibility": {
+                "title": "Tejas Planning \u0026 Income Gap Analysis",
+                "ai_advisory_note": "To achieve this goal within the fixed timeline, increase monthly investible surplus by the funding gap amount. This assumes monthly expenses remain unchanged and the additional income/surplus is invested toward this goal.",
+                "achievable_timeline_with_savings": "24 Years 4 Months",
+                "current_monthly_savings": "₹30,000",
+                "extra_time_required": "3 Years 4 Months",
+                "required_monthly_income": "₹87,176",
+                "selected_timeline": "21 Years"
+              },
+              "table": [
+                {
+                  "goal": "Retirement Planning",
+                  "goal_type": "Long-Term Goal",
+                  "future_corpus_needed": "₹6,21,08,436",
+                  "lumpsum_needed_today": "₹47,69,834",
+                  "monthly_saving_required": "₹47,176",
+                  "years_months_left": "21 Years"
+                }
+              ]
+            },
+            {
+              "type": "long",
+              "title": "Wealth Creation",
+              "priority": "Medium",
+              "sub_title": "Wealth Creation",
+              "recommendations": [
+                "Review the goal amount and 5.00% inflation assumption annually.",
+                "Maintain the required contribution and review progress at least annually."
+              ],
+              "summary_title": "Goal Summary",
+              "summary": {
+                "goal_name": "Wealth Creation",
+                "goal_type": "Long-Term Goal",
+                "target_amount": "₹50,00,000",
+                "target_horizon": "20 Years",
+                "timeline": "20 Years"
+              },
+              "assumptions": {
+                "expected_return": "14% p.a.",
+                "inflation_used": "5% p.a.",
+                "planning_style": "Goal based SIP planning"
+              },
+              "feasibility": {
+                "title": "Tejas Planning \u0026 Income Gap Analysis",
+                "ai_advisory_note": "Congratulations! Your current monthly savings are sufficient to achieve this goal within the selected timeline. Maintain your current savings plan to stay on track toward your goal.",
+                "achievable_timeline_with_savings": "20 Years",
+                "current_monthly_savings": "₹30,000",
+                "extra_time_required": "No extra time required",
+                "required_monthly_income": "₹50,078",
+                "selected_timeline": "20 Years"
+              },
+              "table": [
+                {
+                  "goal": "Wealth Creation",
+                  "goal_type": "Long-Term Goal",
+                  "future_corpus_needed": "₹1,32,66,489",
+                  "lumpsum_needed_today": "₹16,45,494",
+                  "monthly_saving_required": "₹10,078",
+                  "years_months_left": "20 Years"
+                }
+              ]
+            },
+            {
+              "type": "short",
+              "title": "Home Purchase / Home Upgrade",
+              "priority": "Medium",
+              "sub_title": "Home Purchase / Home Upgrade",
+              "recommendations": [
+                "Review the goal amount and 6.00% inflation assumption annually.",
+                "Increase monthly surplus or extend the selected timeline."
+              ],
+              "summary_title": "Goal Summary",
+              "summary": {
+                "goal_name": "Home Purchase / Home Upgrade",
+                "goal_type": "Short-Term Goal",
+                "target_amount": "₹40,00,000",
+                "target_horizon": "5 Years",
+                "timeline": "5 Years"
+              },
+              "assumptions": {
+                "expected_return": "11% p.a.",
+                "inflation_used": "6% p.a.",
+                "planning_style": "Goal based SIP planning"
+              },
+              "feasibility": {
+                "title": "Tejas Planning \u0026 Income Gap Analysis",
+                "ai_advisory_note": "To achieve this goal within the fixed timeline, increase monthly investible surplus by the funding gap amount. This assumes monthly expenses remain unchanged and the additional income/surplus is invested toward this goal.",
+                "achievable_timeline_with_savings": "8 Years 10 Months",
+                "current_monthly_savings": "₹30,000",
+                "extra_time_required": "3 Years 10 Months",
+                "required_monthly_income": "₹1,06,705",
+                "selected_timeline": "5 Years"
+              },
+              "table": [
+                {
+                  "goal": "Home Purchase / Home Upgrade",
+                  "goal_type": "Short-Term Goal",
+                  "future_corpus_needed": "₹53,52,902",
+                  "lumpsum_needed_today": "₹31,76,687",
+                  "monthly_saving_required": "₹66,705",
+                  "years_months_left": "5 Years"
+                }
+              ]
+            }
+          ],
+          "score": {
+            "value": 65,
+            "label": "Average"
+          },
+          "summary": {
+            "points": [
+              "Total monthly income is ₹1,00,000, giving this report its main cashflow base.",
+              "Monthly expenses are ₹40,000 and monthly savings are ₹30,000, and remaining funds are ₹30,000.",
+              "Current position is assessed as Average.",
+              "3 selected goal(s) are calculated by the Tejas Planning Engine using the applicable goal assumptions.",
+              "Savings ratio is 30.0% and expense ratio is 40.0% of monthly income."
+            ],
+            "title": "Customer Financial Snapshot"
+          }
+        },
+        "message": "Financial plan calculated successfully by Tejas Planning Engine"
+      }
+    },
+    {
+      "name": "custom_goal_name",
+      "request": {
+        "goal_selection_mode": "create_your_own",
+        "full_name": "Sample User",
+        "contact": "9000000001",
+        "email": "sample.user@example.com",
+        "dob": "15/03/1990",
+        "city": "Sample City",
+        "marital_status": "single",
+        "dependents": "0",
+        "children_count": "0",
+        "spouse_income": "0",
+        "risk_appetite": "medium",
+        "investment_experience": "Intermediate",
+        "existing_life_term": "no",
+        "existing_health": "no",
+        "existing_critical": "no",
+        "existing_personal": "no",
+        "existing_life_term_cover": "0",
+        "existing_health_cover": "0",
+        "existing_critical_cover": "0",
+        "existing_personal_cover": "0",
+        "monthly_income": "90000",
+        "monthly_expenses": "35000",
+        "monthly_savings": "40000",
+        "selected_goals_json": [
+          {
+            "key": "others",
+            "label": "Others",
+            "type": "instant",
+            "timeline": "9 Months",
+            "amount": 150000,
+            "months": 9,
+            "customName": "Start a Bakery"
+          }
+        ]
+      },
+      "response": {
+        "success": true,
+        "data": {
+          "common_recommendations": [
+            "If current savings are lower than the required SIP, either extend the timeline or increase monthly income/surplus as shown in the feasibility analysis.",
+            "Review all goal values at least once every year and update them for inflation, income changes and family changes.",
+            "Use annual step-up SIP whenever income increases instead of keeping the same contribution for many years.",
+            "If any plan feels heavy on the current budget, you may review the Achievable Timeline, adjust it gradually, and continue the plan comfortably as your monthly surplus improves.",
+            "Control non-essential expenses and redirect the saved amount toward your priority financial goals.",
+            "Keep emergency fund and insurance protection separate from lifestyle purchases and long-term wealth goals."
+          ],
+          "common_recommendations_subtitle": "Action points based on your current financial position and selected goals",
+          "common_recommendations_title": "Tejas Priority Recommendations",
+          "company_contact": {
+            "brand": "Tejas"
+          },
+          "customer": {
+            "age": 36,
+            "city": "Sample City",
+            "contact": "9000000001",
+            "email": "sample.user@example.com",
+            "full_name": "Sample User",
+            "monthly_expenses": "₹35,000",
+            "monthly_income": "₹90,000",
+            "monthly_savings": "₹40,000",
+            "name": "Sample User"
+          },
+          "database_status": {
+            "id": 0,
+            "saved": false,
+            "report_pdf_url": "",
+            "report_pdf_path": "",
+            "message": "Calculated by Tejas Planning Engine; persistence follows API processing"
+          },
+          "email_status": {
+            "message": "Email delivery is handled after report persistence/PDF generation",
+            "provider": "tejas_mailer",
+            "sent": false
+          },
+          "generated_at": "",
+          "goal_type_engine": true,
+          "insurance_investment": {
+            "asset_allocation": {
+              "Debt": "30%",
+              "Equity": "60%",
+              "Gold / Alternatives": "10%"
+            },
+            "gap_summary": {
+              "Gap Status": "Action Required",
+              "Total Existing Cover": "₹0",
+              "Total Protection Gap": "₹1,78,20,000",
+              "Total Recommended Cover": "₹1,78,20,000",
+              "gap_value": 17820000
+            },
+            "insurance_gap_rows": [
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Life / Term Insurance",
+                "Protection Gap": "₹1,08,00,000",
+                "Recommended Cover": "₹1,08,00,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Health Insurance",
+                "Protection Gap": "₹5,40,000",
+                "Recommended Cover": "₹5,40,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Critical Illness Insurance",
+                "Protection Gap": "₹10,80,000",
+                "Recommended Cover": "₹10,80,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Personal Accident Insurance",
+                "Protection Gap": "₹54,00,000",
+                "Recommended Cover": "₹54,00,000"
+              }
+            ],
+            "interpretation": [
+              "Family definition considered: Self.",
+              "Total members considered for protection planning: 1.",
+              "Total family monthly income considered: ₹90,000.",
+              "Total recommended insurance cover across protection areas: ₹1,78,20,000.",
+              "Total existing insurance cover entered by customer: ₹0.",
+              "Total Tejas identified protection gap: ₹1,78,20,000.",
+              "Monthly surplus considered for investment planning: ₹55,000.",
+              "Asset allocation is based on selected risk appetite: Medium."
+            ],
+            "investment_rows": [
+              {
+                "Investment Bucket": "Emergency Fund",
+                "Monthly Allocation": "₹11,000",
+                "Purpose": "Safety and liquidity",
+                "Suggested Product Type": "Liquid fund / Sweep FD"
+              },
+              {
+                "Investment Bucket": "Goal SIP",
+                "Monthly Allocation": "₹27,500",
+                "Purpose": "Goal funding",
+                "Suggested Product Type": "Diversified SIP portfolio"
+              },
+              {
+                "Investment Bucket": "Long-term Wealth SIP",
+                "Monthly Allocation": "₹16,500",
+                "Purpose": "Long-term wealth creation",
+                "Suggested Product Type": "60% Equity, 30% Debt, 10% Gold"
+              }
+            ]
+          },
+          "pdf_status": {
+            "saved": false,
+            "report_pdf_url": "",
+            "report_pdf_path": ""
+          },
+          "priority_roadmap": [
+            "Start a Bakery: target 9 Months, required monthly contribution ₹16,700"
+          ],
+          "report_pdf_path": "",
+          "report_pdf_url": "",
+          "reports": [
+            {
+              "type": "instant",
+              "title": "Start a Bakery",
+              "priority": "High",
+              "sub_title": "Start a Bakery",
+              "recommendations": [
+                "Review the goal amount and 6.00% inflation assumption annually.",
+                "Maintain the required contribution and review progress at least annually.",
+                "Prefer low-volatility/liquid instruments because the goal horizon is short."
+              ],
+              "summary_title": "Goal Summary",
+              "summary": {
+                "goal_name": "Start a Bakery",
+                "goal_type": "Instant Goal",
+                "target_amount": "₹1,50,000",
+                "target_horizon": "9 Months",
+                "timeline": "9 Months"
+              },
+              "assumptions": {
+                "expected_return": "10% p.a.",
+                "inflation_used": "6% p.a.",
+                "planning_style": "Goal based SIP planning"
+              },
+              "feasibility": {
+                "title": "Tejas Planning \u0026 Income Gap Analysis",
+                "ai_advisory_note": "Congratulations! Your current monthly savings are sufficient to achieve this goal within the selected timeline. Maintain your current savings plan to stay on track toward your goal.",
+                "achievable_timeline_with_savings": "9 Months",
+                "current_monthly_savings": "₹40,000",
+                "extra_time_required": "No extra time required",
+                "required_monthly_income": "₹51,700",
+                "selected_timeline": "9 Months"
+              },
+              "table": [
+                {
+                  "goal": "Start a Bakery",
+                  "goal_type": "Instant Goal",
+                  "future_corpus_needed": "₹1,56,701",
+                  "lumpsum_needed_today": "₹1,45,890",
+                  "monthly_saving_required": "₹16,700",
+                  "years_months_left": "9 Months"
+                }
+              ]
+            }
+          ],
+          "score": {
+            "value": 75,
+            "label": "High"
+          },
+          "summary": {
+            "points": [
+              "Total monthly income is ₹90,000, giving this report its main cashflow base.",
+              "Monthly expenses are ₹35,000 and monthly savings are ₹40,000, and remaining funds are ₹15,000.",
+              "Current position is assessed as High.",
+              "1 selected goal(s) are calculated by the Tejas Planning Engine using the applicable goal assumptions.",
+              "Savings ratio is 44.4% and expense ratio is 38.9% of monthly income."
+            ],
+            "title": "Customer Financial Snapshot"
+          }
+        },
+        "message": "Financial plan calculated successfully by Tejas Planning Engine"
+      }
+    },
+    {
+      "name": "decimal_cashflow",
+      "request": {
+        "goal_selection_mode": "create_your_own",
+        "full_name": "Sample User",
+        "contact": "9000000001",
+        "email": "sample.user@example.com",
+        "dob": "15/03/1990",
+        "city": "Sample City",
+        "marital_status": "single",
+        "dependents": "0",
+        "children_count": "0",
+        "spouse_income": "0",
+        "risk_appetite": "medium",
+        "investment_experience": "Intermediate",
+        "existing_life_term": "no",
+        "existing_health": "no",
+        "existing_critical": "no",
+        "existing_personal": "no",
+        "existing_life_term_cover": "0",
+        "existing_health_cover": "0",
+        "existing_critical_cover": "0",
+        "existing_personal_cover": "0",
+        "monthly_income": "100000.50",
+        "monthly_expenses": "40000.25",
+        "monthly_savings": "30000.75",
+        "selected_goals_json": [
+          {
+            "key": "iphone",
+            "label": "Phone",
+            "type": "instant",
+            "timeline": "9 Months",
+            "amount": 120000.5,
+            "months": 9
+          }
+        ]
+      },
+      "response": {
+        "success": true,
+        "data": {
+          "common_recommendations": [
+            "If current savings are lower than the required SIP, either extend the timeline or increase monthly income/surplus as shown in the feasibility analysis.",
+            "Review all goal values at least once every year and update them for inflation, income changes and family changes.",
+            "Use annual step-up SIP whenever income increases instead of keeping the same contribution for many years.",
+            "If any plan feels heavy on the current budget, you may review the Achievable Timeline, adjust it gradually, and continue the plan comfortably as your monthly surplus improves.",
+            "Control non-essential expenses and redirect the saved amount toward your priority financial goals.",
+            "Keep emergency fund and insurance protection separate from lifestyle purchases and long-term wealth goals."
+          ],
+          "common_recommendations_subtitle": "Action points based on your current financial position and selected goals",
+          "common_recommendations_title": "Tejas Priority Recommendations",
+          "company_contact": {
+            "brand": "Tejas"
+          },
+          "customer": {
+            "age": 36,
+            "city": "Sample City",
+            "contact": "9000000001",
+            "email": "sample.user@example.com",
+            "full_name": "Sample User",
+            "monthly_expenses": "₹40,000",
+            "monthly_income": "₹1,00,001",
+            "monthly_savings": "₹30,001",
+            "name": "Sample User"
+          },
+          "database_status": {
+            "id": 0,
+            "saved": false,
+            "report_pdf_url": "",
+            "report_pdf_path": "",
+            "message": "Calculated by Tejas Planning Engine; persistence follows API processing"
+          },
+          "email_status": {
+            "message": "Email delivery is handled after report persistence/PDF generation",
+            "provider": "tejas_mailer",
+            "sent": false
+          },
+          "generated_at": "",
+          "goal_type_engine": true,
+          "insurance_investment": {
+            "asset_allocation": {
+              "Debt": "30%",
+              "Equity": "60%",
+              "Gold / Alternatives": "10%"
+            },
+            "gap_summary": {
+              "Gap Status": "Action Required",
+              "Total Existing Cover": "₹0",
+              "Total Protection Gap": "₹1,98,00,099",
+              "Total Recommended Cover": "₹1,98,00,099",
+              "gap_value": 19800099
+            },
+            "insurance_gap_rows": [
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Life / Term Insurance",
+                "Protection Gap": "₹1,20,00,060",
+                "Recommended Cover": "₹1,20,00,060"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Health Insurance",
+                "Protection Gap": "₹6,00,003",
+                "Recommended Cover": "₹6,00,003"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Critical Illness Insurance",
+                "Protection Gap": "₹12,00,006",
+                "Recommended Cover": "₹12,00,006"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Personal Accident Insurance",
+                "Protection Gap": "₹60,00,030",
+                "Recommended Cover": "₹60,00,030"
+              }
+            ],
+            "interpretation": [
+              "Family definition considered: Self.",
+              "Total members considered for protection planning: 1.",
+              "Total family monthly income considered: ₹1,00,001.",
+              "Total recommended insurance cover across protection areas: ₹1,98,00,099.",
+              "Total existing insurance cover entered by customer: ₹0.",
+              "Total Tejas identified protection gap: ₹1,98,00,099.",
+              "Monthly surplus considered for investment planning: ₹60,000.",
+              "Asset allocation is based on selected risk appetite: Medium."
+            ],
+            "investment_rows": [
+              {
+                "Investment Bucket": "Emergency Fund",
+                "Monthly Allocation": "₹12,000",
+                "Purpose": "Safety and liquidity",
+                "Suggested Product Type": "Liquid fund / Sweep FD"
+              },
+              {
+                "Investment Bucket": "Goal SIP",
+                "Monthly Allocation": "₹30,000",
+                "Purpose": "Goal funding",
+                "Suggested Product Type": "Diversified SIP portfolio"
+              },
+              {
+                "Investment Bucket": "Long-term Wealth SIP",
+                "Monthly Allocation": "₹18,000",
+                "Purpose": "Long-term wealth creation",
+                "Suggested Product Type": "60% Equity, 30% Debt, 10% Gold"
+              }
+            ]
+          },
+          "pdf_status": {
+            "saved": false,
+            "report_pdf_url": "",
+            "report_pdf_path": ""
+          },
+          "priority_roadmap": [
+            "Phone: target 9 Months, required monthly contribution ₹13,360"
+          ],
+          "report_pdf_path": "",
+          "report_pdf_url": "",
+          "reports": [
+            {
+              "type": "instant",
+              "title": "Phone",
+              "priority": "High",
+              "sub_title": "Phone",
+              "recommendations": [
+                "Review the goal amount and 6.00% inflation assumption annually.",
+                "Maintain the required contribution and review progress at least annually.",
+                "Prefer low-volatility/liquid instruments because the goal horizon is short."
+              ],
+              "summary_title": "Goal Summary",
+              "summary": {
+                "goal_name": "Phone",
+                "goal_type": "Instant Goal",
+                "target_amount": "₹1,20,001",
+                "target_horizon": "9 Months",
+                "timeline": "9 Months"
+              },
+              "assumptions": {
+                "expected_return": "10% p.a.",
+                "inflation_used": "6% p.a.",
+                "planning_style": "Goal based SIP planning"
+              },
+              "feasibility": {
+                "title": "Tejas Planning \u0026 Income Gap Analysis",
+                "ai_advisory_note": "Congratulations! Your current monthly savings are sufficient to achieve this goal within the selected timeline. Maintain your current savings plan to stay on track toward your goal.",
+                "achievable_timeline_with_savings": "9 Months",
+                "current_monthly_savings": "₹30,001",
+                "extra_time_required": "No extra time required",
+                "required_monthly_income": "₹53,360",
+                "selected_timeline": "9 Months"
+              },
+              "table": [
+                {
+                  "goal": "Phone",
+                  "goal_type": "Instant Goal",
+                  "future_corpus_needed": "₹1,25,361",
+                  "lumpsum_needed_today": "₹1,16,713",
+                  "monthly_saving_required": "₹13,360",
+                  "years_months_left": "9 Months"
+                }
+              ]
+            }
+          ],
+          "score": {
+            "value": 75,
+            "label": "High"
+          },
+          "summary": {
+            "points": [
+              "Total monthly income is ₹1,00,001, giving this report its main cashflow base.",
+              "Monthly expenses are ₹40,000 and monthly savings are ₹30,001, and remaining funds are ₹30,000.",
+              "Current position is assessed as High.",
+              "1 selected goal(s) are calculated by the Tejas Planning Engine using the applicable goal assumptions.",
+              "Savings ratio is 30.0% and expense ratio is 40.0% of monthly income."
+            ],
+            "title": "Customer Financial Snapshot"
+          }
+        },
+        "message": "Financial plan calculated successfully by Tejas Planning Engine"
+      }
+    },
+    {
+      "name": "instant_mode",
+      "request": {
+        "goal_selection_mode": "instant",
+        "full_name": "Sample User",
+        "contact": "9000000001",
+        "email": "sample.user@example.com",
+        "dob": "15/03/1990",
+        "city": "Sample City",
+        "marital_status": "",
+        "dependents": "0",
+        "children_count": "0",
+        "spouse_income": "0",
+        "risk_appetite": "medium",
+        "investment_experience": "Beginner",
+        "monthly_income": "70000",
+        "monthly_expenses": "30000",
+        "monthly_savings": "30000",
+        "selected_goals_json": [
+          {
+            "key": "iphone",
+            "label": "Phone",
+            "type": "instant",
+            "timeline": "12 Months",
+            "amount": 90000,
+            "months": 12
+          }
+        ]
+      },
+      "response": {
+        "success": true,
+        "data": {
+          "common_recommendations": [
+            "If current savings are lower than the required SIP, either extend the timeline or increase monthly income/surplus as shown in the feasibility analysis.",
+            "Review all goal values at least once every year and update them for inflation, income changes and family changes.",
+            "Use annual step-up SIP whenever income increases instead of keeping the same contribution for many years.",
+            "If any plan feels heavy on the current budget, you may review the Achievable Timeline, adjust it gradually, and continue the plan comfortably as your monthly surplus improves.",
+            "Control non-essential expenses and redirect the saved amount toward your priority financial goals.",
+            "Keep emergency fund and insurance protection separate from lifestyle purchases and long-term wealth goals."
+          ],
+          "common_recommendations_subtitle": "Action points based on your current financial position and selected goals",
+          "common_recommendations_title": "Tejas Priority Recommendations",
+          "company_contact": {
+            "brand": "Tejas"
+          },
+          "customer": {
+            "age": 36,
+            "city": "Sample City",
+            "contact": "9000000001",
+            "email": "sample.user@example.com",
+            "full_name": "Sample User",
+            "monthly_expenses": "₹30,000",
+            "monthly_income": "₹70,000",
+            "monthly_savings": "₹30,000",
+            "name": "Sample User"
+          },
+          "database_status": {
+            "id": 0,
+            "saved": false,
+            "report_pdf_url": "",
+            "report_pdf_path": "",
+            "message": "Calculated by Tejas Planning Engine; persistence follows API processing"
+          },
+          "email_status": {
+            "message": "Email delivery is handled after report persistence/PDF generation",
+            "provider": "tejas_mailer",
+            "sent": false
+          },
+          "generated_at": "",
+          "goal_type_engine": true,
+          "insurance_investment": {
+            "asset_allocation": {
+              "Debt": "30%",
+              "Equity": "60%",
+              "Gold / Alternatives": "10%"
+            },
+            "gap_summary": {
+              "Gap Status": "Action Required",
+              "Total Existing Cover": "₹0",
+              "Total Protection Gap": "₹1,39,40,000",
+              "Total Recommended Cover": "₹1,39,40,000",
+              "gap_value": 13940000
+            },
+            "insurance_gap_rows": [
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Life / Term Insurance",
+                "Protection Gap": "₹84,00,000",
+                "Recommended Cover": "₹84,00,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Health Insurance",
+                "Protection Gap": "₹5,00,000",
+                "Recommended Cover": "₹5,00,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Critical Illness Insurance",
+                "Protection Gap": "₹8,40,000",
+                "Recommended Cover": "₹8,40,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Personal Accident Insurance",
+                "Protection Gap": "₹42,00,000",
+                "Recommended Cover": "₹42,00,000"
+              }
+            ],
+            "interpretation": [
+              "Family definition considered: Self.",
+              "Total members considered for protection planning: 1.",
+              "Total family monthly income considered: ₹70,000.",
+              "Total recommended insurance cover across protection areas: ₹1,39,40,000.",
+              "Total existing insurance cover entered by customer: ₹0.",
+              "Total Tejas identified protection gap: ₹1,39,40,000.",
+              "Monthly surplus considered for investment planning: ₹40,000.",
+              "Asset allocation is based on selected risk appetite: Medium."
+            ],
+            "investment_rows": [
+              {
+                "Investment Bucket": "Emergency Fund",
+                "Monthly Allocation": "₹8,000",
+                "Purpose": "Safety and liquidity",
+                "Suggested Product Type": "Liquid fund / Sweep FD"
+              },
+              {
+                "Investment Bucket": "Goal SIP",
+                "Monthly Allocation": "₹20,000",
+                "Purpose": "Goal funding",
+                "Suggested Product Type": "Diversified SIP portfolio"
+              },
+              {
+                "Investment Bucket": "Long-term Wealth SIP",
+                "Monthly Allocation": "₹12,000",
+                "Purpose": "Long-term wealth creation",
+                "Suggested Product Type": "60% Equity, 30% Debt, 10% Gold"
+              }
+            ]
+          },
+          "pdf_status": {
+            "saved": false,
+            "report_pdf_url": "",
+            "report_pdf_path": ""
+          },
+          "priority_roadmap": [
+            "Phone: target 12 Months, required monthly contribution ₹7,529"
+          ],
+          "report_pdf_path": "",
+          "report_pdf_url": "",
+          "reports": [
+            {
+              "type": "instant",
+              "title": "Phone",
+              "priority": "High",
+              "sub_title": "Phone",
+              "recommendations": [
+                "Review the goal amount and 6.00% inflation assumption annually.",
+                "Maintain the required contribution and review progress at least annually.",
+                "Prefer low-volatility/liquid instruments because the goal horizon is short."
+              ],
+              "summary_title": "Goal Summary",
+              "summary": {
+                "goal_name": "Phone",
+                "goal_type": "Instant Goal",
+                "target_amount": "₹90,000",
+                "target_horizon": "12 Months",
+                "timeline": "12 Months"
+              },
+              "assumptions": {
+                "expected_return": "10% p.a.",
+                "inflation_used": "6% p.a.",
+                "planning_style": "Goal based SIP planning"
+              },
+              "feasibility": {
+                "title": "Tejas Planning \u0026 Income Gap Analysis",
+                "ai_advisory_note": "Congratulations! Your current monthly savings are sufficient to achieve this goal within the selected timeline. Maintain your current savings plan to stay on track toward your goal.",
+                "achievable_timeline_with_savings": "1 Year",
+                "current_monthly_savings": "₹30,000",
+                "extra_time_required": "No extra time required",
+                "required_monthly_income": "₹37,529",
+                "selected_timeline": "12 Months"
+              },
+              "table": [
+                {
+                  "goal": "Phone",
+                  "goal_type": "Instant Goal",
+                  "future_corpus_needed": "₹95,400",
+                  "lumpsum_needed_today": "₹86,727",
+                  "monthly_saving_required": "₹7,529",
+                  "years_months_left": "12 Months"
+                }
+              ]
+            }
+          ],
+          "score": {
+            "value": 72,
+            "label": "Average"
+          },
+          "summary": {
+            "points": [
+              "Total monthly income is ₹70,000, giving this report its main cashflow base.",
+              "Monthly expenses are ₹30,000 and monthly savings are ₹30,000, and remaining funds are ₹10,000.",
+              "Current position is assessed as Average.",
+              "1 selected goal(s) are calculated by the Tejas Planning Engine using the applicable goal assumptions.",
+              "Savings ratio is 42.9% and expense ratio is 42.9% of monthly income."
+            ],
+            "title": "Customer Financial Snapshot"
+          }
+        },
+        "message": "Financial plan calculated successfully by Tejas Planning Engine"
+      }
+    },
+    {
+      "name": "married_spouse_insured",
+      "request": {
+        "goal_selection_mode": "create_your_own",
+        "full_name": "Sample User",
+        "contact": "9000000001",
+        "email": "sample.user@example.com",
+        "dob": "15/03/1990",
+        "city": "Sample City",
+        "marital_status": "married",
+        "dependents": "2",
+        "children_count": "1",
+        "child_1_name": "Child One",
+        "child_1_dob": "10/06/2018",
+        "spouse_income": "60000",
+        "spouse_dob": "20/08/1991",
+        "risk_appetite": "medium",
+        "investment_experience": "Intermediate",
+        "existing_life_term": "yes",
+        "existing_health": "yes",
+        "existing_critical": "yes",
+        "existing_personal": "yes",
+        "existing_life_term_cover": "10000000",
+        "existing_health_cover": "500000",
+        "existing_critical_cover": "1000000",
+        "existing_personal_cover": "800000",
+        "monthly_income": "150000",
+        "monthly_expenses": "70000",
+        "monthly_savings": "60000",
+        "selected_goals_json": [
+          {
+            "key": "higher_education",
+            "label": "Higher Education",
+            "type": "short",
+            "timeline": "4 Years",
+            "amount": 3000000,
+            "years": 4
+          },
+          {
+            "key": "wealth",
+            "label": "Wealth Creation",
+            "type": "long",
+            "timeline": "22 Years",
+            "amount": 25000000,
+            "years": 22
+          },
+          {
+            "key": "retirement",
+            "label": "Retirement Planning",
+            "type": "long",
+            "timeline": "25 Years",
+            "amount": 30000000,
+            "years": 25
+          }
+        ]
+      },
+      "response": {
+        "success": true,
+        "data": {
+          "common_recommendations": [
+            "If current savings are lower than the required SIP, either extend the timeline or increase monthly income/surplus as shown in the feasibility analysis.",
+            "Review all goal values at least once every year and update them for inflation, income changes and family changes.",
+            "Use annual step-up SIP whenever income increases instead of keeping the same contribution for many years.",
+            "If any plan feels heavy on the current budget, you may review the Achievable Timeline, adjust it gradually, and continue the plan comfortably as your monthly surplus improves.",
+            "Control non-essential expenses and redirect the saved amount toward your priority financial goals.",
+            "Keep emergency fund and insurance protection separate from lifestyle purchases and long-term wealth goals."
+          ],
+          "common_recommendations_subtitle": "Action points based on your current financial position and selected goals",
+          "common_recommendations_title": "Tejas Priority Recommendations",
+          "company_contact": {
+            "brand": "Tejas"
+          },
+          "customer": {
+            "age": 36,
+            "city": "Sample City",
+            "contact": "9000000001",
+            "email": "sample.user@example.com",
+            "full_name": "Sample User",
+            "monthly_expenses": "₹70,000",
+            "monthly_income": "₹1,50,000",
+            "monthly_savings": "₹60,000",
+            "name": "Sample User"
+          },
+          "database_status": {
+            "id": 0,
+            "saved": false,
+            "report_pdf_url": "",
+            "report_pdf_path": "",
+            "message": "Calculated by Tejas Planning Engine; persistence follows API processing"
+          },
+          "email_status": {
+            "message": "Email delivery is handled after report persistence/PDF generation",
+            "provider": "tejas_mailer",
+            "sent": false
+          },
+          "generated_at": "",
+          "goal_type_engine": true,
+          "insurance_investment": {
+            "asset_allocation": {
+              "Debt": "30%",
+              "Equity": "60%",
+              "Gold / Alternatives": "10%"
+            },
+            "gap_summary": {
+              "Gap Status": "Action Required",
+              "Total Existing Cover": "₹1,23,00,000",
+              "Total Protection Gap": "₹3,43,20,000",
+              "Total Recommended Cover": "₹4,66,20,000",
+              "gap_value": 34320000
+            },
+            "insurance_gap_rows": [
+              {
+                "Existing Cover": "₹1,00,00,000",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Life / Term Insurance",
+                "Protection Gap": "₹2,02,40,000",
+                "Recommended Cover": "₹3,02,40,000"
+              },
+              {
+                "Existing Cover": "₹5,00,000",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Health Insurance",
+                "Protection Gap": "₹7,60,000",
+                "Recommended Cover": "₹12,60,000"
+              },
+              {
+                "Existing Cover": "₹10,00,000",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Critical Illness Insurance",
+                "Protection Gap": "₹15,20,000",
+                "Recommended Cover": "₹25,20,000"
+              },
+              {
+                "Existing Cover": "₹8,00,000",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Personal Accident Insurance",
+                "Protection Gap": "₹1,18,00,000",
+                "Recommended Cover": "₹1,26,00,000"
+              }
+            ],
+            "interpretation": [
+              "Family definition considered: Self + Spouse + 1 Child/Children + 2 Dependent(s).",
+              "Total members considered for protection planning: 5.",
+              "Total family monthly income considered: ₹2,10,000.",
+              "Total recommended insurance cover across protection areas: ₹4,66,20,000.",
+              "Total existing insurance cover entered by customer: ₹1,23,00,000.",
+              "Total Tejas identified protection gap: ₹3,43,20,000.",
+              "Monthly surplus considered for investment planning: ₹1,40,000.",
+              "Asset allocation is based on selected risk appetite: Medium.",
+              "Spouse age considered: 35 years.",
+              "Spouse monthly income considered: ₹60,000."
+            ],
+            "investment_rows": [
+              {
+                "Investment Bucket": "Emergency Fund",
+                "Monthly Allocation": "₹28,000",
+                "Purpose": "Safety and liquidity",
+                "Suggested Product Type": "Liquid fund / Sweep FD"
+              },
+              {
+                "Investment Bucket": "Goal SIP",
+                "Monthly Allocation": "₹70,000",
+                "Purpose": "Goal funding",
+                "Suggested Product Type": "Diversified SIP portfolio"
+              },
+              {
+                "Investment Bucket": "Long-term Wealth SIP",
+                "Monthly Allocation": "₹42,000",
+                "Purpose": "Long-term wealth creation",
+                "Suggested Product Type": "60% Equity, 30% Debt, 10% Gold"
+              }
+            ]
+          },
+          "pdf_status": {
+            "saved": false,
+            "report_pdf_url": "",
+            "report_pdf_path": ""
+          },
+          "priority_roadmap": [
+            "Higher Education: target 4 Years, required monthly contribution ₹62,596",
+            "Wealth Creation: target 22 Years, required monthly contribution ₹69,518",
+            "Retirement Planning: target 25 Years, required monthly contribution ₹67,851"
+          ],
+          "report_pdf_path": "",
+          "report_pdf_url": "",
+          "reports": [
+            {
+              "type": "short",
+              "title": "Higher Education",
+              "priority": "High",
+              "sub_title": "Higher Education",
+              "recommendations": [
+                "Review the goal amount and 6.00% inflation assumption annually.",
+                "Increase monthly surplus or extend the selected timeline."
+              ],
+              "summary_title": "Goal Summary",
+              "summary": {
+                "goal_name": "Higher Education",
+                "goal_type": "Short-Term Goal",
+                "target_amount": "₹30,00,000",
+                "target_horizon": "4 Years",
+                "timeline": "4 Years"
+              },
+              "assumptions": {
+                "expected_return": "11% p.a.",
+                "inflation_used": "6% p.a.",
+                "planning_style": "Goal based SIP planning"
+              },
+              "feasibility": {
+                "title": "Tejas Planning \u0026 Income Gap Analysis",
+                "ai_advisory_note": "To achieve this goal within the fixed timeline, increase monthly investible surplus by the funding gap amount. This assumes monthly expenses remain unchanged and the additional income/surplus is invested toward this goal.",
+                "achievable_timeline_with_savings": "4 Years 2 Months",
+                "current_monthly_savings": "₹60,000",
+                "extra_time_required": "2 Months",
+                "required_monthly_income": "₹1,32,596",
+                "selected_timeline": "4 Years"
+              },
+              "table": [
+                {
+                  "goal": "Higher Education",
+                  "goal_type": "Short-Term Goal",
+                  "future_corpus_needed": "₹37,87,431",
+                  "lumpsum_needed_today": "₹24,94,898",
+                  "monthly_saving_required": "₹62,596",
+                  "years_months_left": "4 Years"
+                }
+              ]
+            },
+            {
+              "type": "long",
+              "title": "Wealth Creation",
+              "priority": "Medium",
+              "sub_title": "Wealth Creation",
+              "recommendations": [
+                "Review the goal amount and 6.00% inflation assumption annually.",
+                "Increase monthly surplus or extend the selected timeline."
+              ],
+              "summary_title": "Goal Summary",
+              "summary": {
+                "goal_name": "Wealth Creation",
+                "goal_type": "Long-Term Goal",
+                "target_amount": "₹2,50,00,000",
+                "target_horizon": "22 Years",
+                "timeline": "22 Years"
+              },
+              "assumptions": {
+                "expected_return": "12% p.a.",
+                "inflation_used": "6% p.a.",
+                "planning_style": "Goal based SIP planning"
+              },
+              "feasibility": {
+                "title": "Tejas Planning \u0026 Income Gap Analysis",
+                "ai_advisory_note": "To achieve this goal within the fixed timeline, increase monthly investible surplus by the funding gap amount. This assumes monthly expenses remain unchanged and the additional income/surplus is invested toward this goal.",
+                "achievable_timeline_with_savings": "23 Years 2 Months",
+                "current_monthly_savings": "₹60,000",
+                "extra_time_required": "1 Years 2 Months",
+                "required_monthly_income": "₹1,39,518",
+                "selected_timeline": "22 Years"
+              },
+              "table": [
+                {
+                  "goal": "Wealth Creation",
+                  "goal_type": "Long-Term Goal",
+                  "future_corpus_needed": "₹9,00,88,435",
+                  "lumpsum_needed_today": "₹74,45,134",
+                  "monthly_saving_required": "₹69,518",
+                  "years_months_left": "22 Years"
+                }
+              ]
+            },
+            {
+              "type": "long",
+              "title": "Retirement Planning",
+              "priority": "Medium",
+              "sub_title": "Retirement Planning",
+              "recommendations": [
+                "Review the goal amount and 6.00% inflation assumption annually.",
+                "Increase monthly surplus or extend the selected timeline."
+              ],
+              "summary_title": "Goal Summary",
+              "summary": {
+                "goal_name": "Retirement Planning",
+                "goal_type": "Long-Term Goal",
+                "target_amount": "₹3,00,00,000",
+                "target_horizon": "25 Years",
+                "timeline": "25 Years"
+              },
+              "assumptions": {
+                "expected_return": "12% p.a.",
+                "inflation_used": "6% p.a.",
+                "planning_style": "Goal based SIP planning"
+              },
+              "feasibility": {
+                "title": "Tejas Planning \u0026 Income Gap Analysis",
+                "ai_advisory_note": "To achieve this goal within the fixed timeline, increase monthly investible surplus by the funding gap amount. This assumes monthly expenses remain unchanged and the additional income/surplus is invested toward this goal.",
+                "achievable_timeline_with_savings": "26 Years",
+                "current_monthly_savings": "₹60,000",
+                "extra_time_required": "1 Year",
+                "required_monthly_income": "₹1,37,851",
+                "selected_timeline": "25 Years"
+              },
+              "table": [
+                {
+                  "goal": "Retirement Planning",
+                  "goal_type": "Long-Term Goal",
+                  "future_corpus_needed": "₹12,87,56,122",
+                  "lumpsum_needed_today": "₹75,73,861",
+                  "monthly_saving_required": "₹67,851",
+                  "years_months_left": "25 Years"
+                }
+              ]
+            }
+          ],
+          "score": {
+            "value": 66,
+            "label": "Average"
+          },
+          "summary": {
+            "points": [
+              "Total monthly income is ₹1,50,000, giving this report its main cashflow base.",
+              "Monthly expenses are ₹70,000 and monthly savings are ₹60,000, and remaining funds are ₹20,000.",
+              "Current position is assessed as Average.",
+              "3 selected goal(s) are calculated by the Tejas Planning Engine using the applicable goal assumptions.",
+              "Savings ratio is 40.0% and expense ratio is 46.7% of monthly income."
+            ],
+            "title": "Customer Financial Snapshot"
+          }
+        },
+        "message": "Financial plan calculated successfully by Tejas Planning Engine"
+      }
+    },
+    {
+      "name": "married_two_children",
+      "request": {
+        "goal_selection_mode": "create_your_own",
+        "full_name": "Sample User",
+        "contact": "9000000001",
+        "email": "sample.user@example.com",
+        "dob": "15/03/1990",
+        "city": "Sample City",
+        "marital_status": "married",
+        "dependents": "3",
+        "children_count": "2",
+        "child_1_name": "Child One",
+        "child_1_dob": "01/01/2016",
+        "child_2_name": "Child Two",
+        "child_2_dob": "05/09/2020",
+        "spouse_income": "0",
+        "spouse_dob": "02/02/1992",
+        "risk_appetite": "high",
+        "investment_experience": "Advance",
+        "existing_life_term": "yes",
+        "existing_health": "no",
+        "existing_critical": "no",
+        "existing_personal": "no",
+        "existing_life_term_cover": "5000000",
+        "existing_health_cover": "0",
+        "existing_critical_cover": "0",
+        "existing_personal_cover": "0",
+        "monthly_income": "120000",
+        "monthly_expenses": "60000",
+        "monthly_savings": "45000",
+        "selected_goals_json": [
+          {
+            "key": "car_purchase",
+            "label": "Car Purchase",
+            "type": "short",
+            "timeline": "2 Years",
+            "amount": 800000,
+            "years": 2
+          }
+        ]
+      },
+      "response": {
+        "success": true,
+        "data": {
+          "common_recommendations": [
+            "If current savings are lower than the required SIP, either extend the timeline or increase monthly income/surplus as shown in the feasibility analysis.",
+            "Review all goal values at least once every year and update them for inflation, income changes and family changes.",
+            "Use annual step-up SIP whenever income increases instead of keeping the same contribution for many years.",
+            "If any plan feels heavy on the current budget, you may review the Achievable Timeline, adjust it gradually, and continue the plan comfortably as your monthly surplus improves.",
+            "Control non-essential expenses and redirect the saved amount toward your priority financial goals.",
+            "Keep emergency fund and insurance protection separate from lifestyle purchases and long-term wealth goals."
+          ],
+          "common_recommendations_subtitle": "Action points based on your current financial position and selected goals",
+          "common_recommendations_title": "Tejas Priority Recommendations",
+          "company_contact": {
+            "brand": "Tejas"
+          },
+          "customer": {
+            "age": 36,
+            "city": "Sample City",
+            "contact": "9000000001",
+            "email": "sample.user@example.com",
+            "full_name": "Sample User",
+            "monthly_expenses": "₹60,000",
+            "monthly_income": "₹1,20,000",
+            "monthly_savings": "₹45,000",
+            "name": "Sample User"
+          },
+          "database_status": {
+            "id": 0,
+            "saved": false,
+            "report_pdf_url": "",
+            "report_pdf_path": "",
+            "message": "Calculated by Tejas Planning Engine; persistence follows API processing"
+          },
+          "email_status": {
+            "message": "Email delivery is handled after report persistence/PDF generation",
+            "provider": "tejas_mailer",
+            "sent": false
+          },
+          "generated_at": "",
+          "goal_type_engine": true,
+          "insurance_investment": {
+            "asset_allocation": {
+              "Debt": "15%",
+              "Equity": "75%",
+              "Gold / Alternatives": "10%"
+            },
+            "gap_summary": {
+              "Gap Status": "Action Required",
+              "Total Existing Cover": "₹50,00,000",
+              "Total Protection Gap": "₹2,30,80,000",
+              "Total Recommended Cover": "₹2,80,80,000",
+              "gap_value": 23080000
+            },
+            "insurance_gap_rows": [
+              {
+                "Existing Cover": "₹50,00,000",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Life / Term Insurance",
+                "Protection Gap": "₹1,37,20,000",
+                "Recommended Cover": "₹1,87,20,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Health Insurance",
+                "Protection Gap": "₹7,20,000",
+                "Recommended Cover": "₹7,20,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Critical Illness Insurance",
+                "Protection Gap": "₹14,40,000",
+                "Recommended Cover": "₹14,40,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Personal Accident Insurance",
+                "Protection Gap": "₹72,00,000",
+                "Recommended Cover": "₹72,00,000"
+              }
+            ],
+            "interpretation": [
+              "Family definition considered: Self + Spouse + 2 Child/Children + 3 Dependent(s).",
+              "Total members considered for protection planning: 7.",
+              "Total family monthly income considered: ₹1,20,000.",
+              "Total recommended insurance cover across protection areas: ₹2,80,80,000.",
+              "Total existing insurance cover entered by customer: ₹50,00,000.",
+              "Total Tejas identified protection gap: ₹2,30,80,000.",
+              "Monthly surplus considered for investment planning: ₹60,000.",
+              "Asset allocation is based on selected risk appetite: High.",
+              "Spouse age considered: 34 years.",
+              "Spouse monthly income considered: ₹0."
+            ],
+            "investment_rows": [
+              {
+                "Investment Bucket": "Emergency Fund",
+                "Monthly Allocation": "₹12,000",
+                "Purpose": "Safety and liquidity",
+                "Suggested Product Type": "Liquid fund / Sweep FD"
+              },
+              {
+                "Investment Bucket": "Goal SIP",
+                "Monthly Allocation": "₹30,000",
+                "Purpose": "Goal funding",
+                "Suggested Product Type": "Diversified SIP portfolio"
+              },
+              {
+                "Investment Bucket": "Long-term Wealth SIP",
+                "Monthly Allocation": "₹18,000",
+                "Purpose": "Long-term wealth creation",
+                "Suggested Product Type": "75% Equity, 15% Debt, 10% Gold"
+              }
+            ]
+          },
+          "pdf_status": {
+            "saved": false,
+            "report_pdf_url": "",
+            "report_pdf_path": ""
+          },
+          "priority_roadmap": [
+            "Car Purchase: target 2 Years, required monthly contribution ₹33,349"
+          ],
+          "report_pdf_path": "",
+          "report_pdf_url": "",
+          "reports": [
+            {
+              "type": "short",
+              "title": "Car Purchase",
+              "priority": "High",
+              "sub_title": "Car Purchase",
+              "recommendations": [
+                "Review the goal amount and 6.00% inflation assumption annually.",
+                "Maintain the required contribution and review progress at least annually."
+              ],
+              "summary_title": "Goal Summary",
+              "summary": {
+                "goal_name": "Car Purchase",
+                "goal_type": "Short-Term Goal",
+                "target_amount": "₹8,00,000",
+                "target_horizon": "2 Years",
+                "timeline": "2 Years"
+              },
+              "assumptions": {
+                "expected_return": "11% p.a.",
+                "inflation_used": "6% p.a.",
+                "planning_style": "Goal based SIP planning"
+              },
+              "feasibility": {
+                "title": "Tejas Planning \u0026 Income Gap Analysis",
+                "ai_advisory_note": "Congratulations! Your current monthly savings are sufficient to achieve this goal within the selected timeline. Maintain your current savings plan to stay on track toward your goal.",
+                "achievable_timeline_with_savings": "2 Years",
+                "current_monthly_savings": "₹45,000",
+                "extra_time_required": "No extra time required",
+                "required_monthly_income": "₹93,349",
+                "selected_timeline": "2 Years"
+              },
+              "table": [
+                {
+                  "goal": "Car Purchase",
+                  "goal_type": "Short-Term Goal",
+                  "future_corpus_needed": "₹8,98,880",
+                  "lumpsum_needed_today": "₹7,29,551",
+                  "monthly_saving_required": "₹33,349",
+                  "years_months_left": "2 Years"
+                }
+              ]
+            }
+          ],
+          "score": {
+            "value": 83,
+            "label": "High"
+          },
+          "summary": {
+            "points": [
+              "Total monthly income is ₹1,20,000, giving this report its main cashflow base.",
+              "Monthly expenses are ₹60,000 and monthly savings are ₹45,000, and remaining funds are ₹15,000.",
+              "Current position is assessed as High.",
+              "1 selected goal(s) are calculated by the Tejas Planning Engine using the applicable goal assumptions.",
+              "Savings ratio is 37.5% and expense ratio is 50.0% of monthly income."
+            ],
+            "title": "Customer Financial Snapshot"
+          }
+        },
+        "message": "Financial plan calculated successfully by Tejas Planning Engine"
+      }
+    },
+    {
+      "name": "missing_mode",
+      "request": {
+        "full_name": "Sample User",
+        "contact": "9000000001",
+        "email": "sample.user@example.com",
+        "dob": "15/03/1990",
+        "city": "Sample City",
+        "marital_status": "single",
+        "dependents": "0",
+        "children_count": "0",
+        "spouse_income": "0",
+        "risk_appetite": "medium",
+        "investment_experience": "Intermediate",
+        "existing_life_term": "no",
+        "existing_health": "no",
+        "existing_critical": "no",
+        "existing_personal": "no",
+        "existing_life_term_cover": "0",
+        "existing_health_cover": "0",
+        "existing_critical_cover": "0",
+        "existing_personal_cover": "0",
+        "monthly_income": "100000",
+        "monthly_expenses": "40000",
+        "monthly_savings": "30000",
+        "selected_goals_json": [
+          {
+            "key": "iphone",
+            "label": "Phone",
+            "type": "instant",
+            "timeline": "12 Months",
+            "amount": 90000,
+            "months": 12
+          }
+        ]
+      },
+      "validation_error": "goal_selection_mode is required and must be one of: instant, short, long, create_your_own",
+      "response": {
+        "success": true,
+        "data": {
+          "common_recommendations": [
+            "If current savings are lower than the required SIP, either extend the timeline or increase monthly income/surplus as shown in the feasibility analysis.",
+            "Review all goal values at least once every year and update them for inflation, income changes and family changes.",
+            "Use annual step-up SIP whenever income increases instead of keeping the same contribution for many years.",
+            "If any plan feels heavy on the current budget, you may review the Achievable Timeline, adjust it gradually, and continue the plan comfortably as your monthly surplus improves.",
+            "Control non-essential expenses and redirect the saved amount toward your priority financial goals.",
+            "Keep emergency fund and insurance protection separate from lifestyle purchases and long-term wealth goals."
+          ],
+          "common_recommendations_subtitle": "Action points based on your current financial position and selected goals",
+          "common_recommendations_title": "Tejas Priority Recommendations",
+          "company_contact": {
+            "brand": "Tejas"
+          },
+          "customer": {
+            "age": 36,
+            "city": "Sample City",
+            "contact": "9000000001",
+            "email": "sample.user@example.com",
+            "full_name": "Sample User",
+            "monthly_expenses": "₹40,000",
+            "monthly_income": "₹1,00,000",
+            "monthly_savings": "₹30,000",
+            "name": "Sample User"
+          },
+          "database_status": {
+            "id": 0,
+            "saved": false,
+            "report_pdf_url": "",
+            "report_pdf_path": "",
+            "message": "Calculated by Tejas Planning Engine; persistence follows API processing"
+          },
+          "email_status": {
+            "message": "Email delivery is handled after report persistence/PDF generation",
+            "provider": "tejas_mailer",
+            "sent": false
+          },
+          "generated_at": "",
+          "goal_type_engine": true,
+          "insurance_investment": {
+            "asset_allocation": {
+              "Debt": "30%",
+              "Equity": "60%",
+              "Gold / Alternatives": "10%"
+            },
+            "gap_summary": {
+              "Gap Status": "Action Required",
+              "Total Existing Cover": "₹0",
+              "Total Protection Gap": "₹1,98,00,000",
+              "Total Recommended Cover": "₹1,98,00,000",
+              "gap_value": 19800000
+            },
+            "insurance_gap_rows": [
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Life / Term Insurance",
+                "Protection Gap": "₹1,20,00,000",
+                "Recommended Cover": "₹1,20,00,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Health Insurance",
+                "Protection Gap": "₹6,00,000",
+                "Recommended Cover": "₹6,00,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Critical Illness Insurance",
+                "Protection Gap": "₹12,00,000",
+                "Recommended Cover": "₹12,00,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Personal Accident Insurance",
+                "Protection Gap": "₹60,00,000",
+                "Recommended Cover": "₹60,00,000"
+              }
+            ],
+            "interpretation": [
+              "Family definition considered: Self.",
+              "Total members considered for protection planning: 1.",
+              "Total family monthly income considered: ₹1,00,000.",
+              "Total recommended insurance cover across protection areas: ₹1,98,00,000.",
+              "Total existing insurance cover entered by customer: ₹0.",
+              "Total Tejas identified protection gap: ₹1,98,00,000.",
+              "Monthly surplus considered for investment planning: ₹60,000.",
+              "Asset allocation is based on selected risk appetite: Medium."
+            ],
+            "investment_rows": [
+              {
+                "Investment Bucket": "Emergency Fund",
+                "Monthly Allocation": "₹12,000",
+                "Purpose": "Safety and liquidity",
+                "Suggested Product Type": "Liquid fund / Sweep FD"
+              },
+              {
+                "Investment Bucket": "Goal SIP",
+                "Monthly Allocation": "₹30,000",
+                "Purpose": "Goal funding",
+                "Suggested Product Type": "Diversified SIP portfolio"
+              },
+              {
+                "Investment Bucket": "Long-term Wealth SIP",
+                "Monthly Allocation": "₹18,000",
+                "Purpose": "Long-term wealth creation",
+                "Suggested Product Type": "60% Equity, 30% Debt, 10% Gold"
+              }
+            ]
+          },
+          "pdf_status": {
+            "saved": false,
+            "report_pdf_url": "",
+            "report_pdf_path": ""
+          },
+          "priority_roadmap": [
+            "Phone: target 12 Months, required monthly contribution ₹7,529"
+          ],
+          "report_pdf_path": "",
+          "report_pdf_url": "",
+          "reports": [
+            {
+              "type": "instant",
+              "title": "Phone",
+              "priority": "High",
+              "sub_title": "Phone",
+              "recommendations": [
+                "Review the goal amount and 6.00% inflation assumption annually.",
+                "Maintain the required contribution and review progress at least annually.",
+                "Prefer low-volatility/liquid instruments because the goal horizon is short."
+              ],
+              "summary_title": "Goal Summary",
+              "summary": {
+                "goal_name": "Phone",
+                "goal_type": "Instant Goal",
+                "target_amount": "₹90,000",
+                "target_horizon": "12 Months",
+                "timeline": "12 Months"
+              },
+              "assumptions": {
+                "expected_return": "10% p.a.",
+                "inflation_used": "6% p.a.",
+                "planning_style": "Goal based SIP planning"
+              },
+              "feasibility": {
+                "title": "Tejas Planning \u0026 Income Gap Analysis",
+                "ai_advisory_note": "Congratulations! Your current monthly savings are sufficient to achieve this goal within the selected timeline. Maintain your current savings plan to stay on track toward your goal.",
+                "achievable_timeline_with_savings": "1 Year",
+                "current_monthly_savings": "₹30,000",
+                "extra_time_required": "No extra time required",
+                "required_monthly_income": "₹47,529",
+                "selected_timeline": "12 Months"
+              },
+              "table": [
+                {
+                  "goal": "Phone",
+                  "goal_type": "Instant Goal",
+                  "future_corpus_needed": "₹95,400",
+                  "lumpsum_needed_today": "₹86,727",
+                  "monthly_saving_required": "₹7,529",
+                  "years_months_left": "12 Months"
+                }
+              ]
+            }
+          ],
+          "score": {
+            "value": 75,
+            "label": "High"
+          },
+          "summary": {
+            "points": [
+              "Total monthly income is ₹1,00,000, giving this report its main cashflow base.",
+              "Monthly expenses are ₹40,000 and monthly savings are ₹30,000, and remaining funds are ₹30,000.",
+              "Current position is assessed as High.",
+              "1 selected goal(s) are calculated by the Tejas Planning Engine using the applicable goal assumptions.",
+              "Savings ratio is 30.0% and expense ratio is 40.0% of monthly income."
+            ],
+            "title": "Customer Financial Snapshot"
+          }
+        },
+        "message": "Financial plan calculated successfully by Tejas Planning Engine"
+      }
+    },
+    {
+      "name": "negative_amount",
+      "request": {
+        "goal_selection_mode": "create_your_own",
+        "full_name": "Sample User",
+        "contact": "9000000001",
+        "email": "sample.user@example.com",
+        "dob": "15/03/1990",
+        "city": "Sample City",
+        "marital_status": "single",
+        "dependents": "0",
+        "children_count": "0",
+        "spouse_income": "0",
+        "risk_appetite": "medium",
+        "investment_experience": "Intermediate",
+        "existing_life_term": "no",
+        "existing_health": "no",
+        "existing_critical": "no",
+        "existing_personal": "no",
+        "existing_life_term_cover": "0",
+        "existing_health_cover": "0",
+        "existing_critical_cover": "0",
+        "existing_personal_cover": "0",
+        "monthly_income": "100000",
+        "monthly_expenses": "40000",
+        "monthly_savings": "30000",
+        "selected_goals_json": [
+          {
+            "key": "car_purchase",
+            "label": "Car Purchase",
+            "type": "short",
+            "timeline": "3 Years",
+            "amount": -5,
+            "years": 3
+          }
+        ]
+      },
+      "validation_error": "selected_goals_json[0].amount must be greater than 0",
+      "engine_error": "FP_GOAL_001: selected_goals_json[0].amount must be greater than zero"
+    },
+    {
+      "name": "no_goals",
+      "request": {
+        "goal_selection_mode": "create_your_own",
+        "full_name": "Sample User",
+        "contact": "9000000001",
+        "email": "sample.user@example.com",
+        "dob": "15/03/1990",
+        "city": "Sample City",
+        "marital_status": "single",
+        "dependents": "0",
+        "children_count": "0",
+        "spouse_income": "0",
+        "risk_appetite": "medium",
+        "investment_experience": "Intermediate",
+        "existing_life_term": "no",
+        "existing_health": "no",
+        "existing_critical": "no",
+        "existing_personal": "no",
+        "existing_life_term_cover": "0",
+        "existing_health_cover": "0",
+        "existing_critical_cover": "0",
+        "existing_personal_cover": "0",
+        "monthly_income": "60000",
+        "monthly_expenses": "30000",
+        "monthly_savings": "20000",
+        "selected_goals_json": []
+      },
+      "validation_error": "selected_goals_json must contain at least one goal",
+      "engine_error": "FP_GOAL_001: at least one goal is required"
+    },
+    {
+      "name": "risk_high",
+      "request": {
+        "goal_selection_mode": "create_your_own",
+        "full_name": "Sample User",
+        "contact": "9000000001",
+        "email": "sample.user@example.com",
+        "dob": "15/03/1990",
+        "city": "Sample City",
+        "marital_status": "single",
+        "dependents": "0",
+        "children_count": "0",
+        "spouse_income": "0",
+        "risk_appetite": "high",
+        "investment_experience": "Advance",
+        "existing_life_term": "no",
+        "existing_health": "no",
+        "existing_critical": "no",
+        "existing_personal": "no",
+        "existing_life_term_cover": "0",
+        "existing_health_cover": "0",
+        "existing_critical_cover": "0",
+        "existing_personal_cover": "0",
+        "monthly_income": "250000",
+        "monthly_expenses": "90000",
+        "monthly_savings": "120000",
+        "selected_goals_json": [
+          {
+            "key": "vacation",
+            "label": "Vacation Plan",
+            "type": "instant",
+            "timeline": "6 Months",
+            "amount": 200000,
+            "months": 6
+          }
+        ]
+      },
+      "response": {
+        "success": true,
+        "data": {
+          "common_recommendations": [
+            "If current savings are lower than the required SIP, either extend the timeline or increase monthly income/surplus as shown in the feasibility analysis.",
+            "Review all goal values at least once every year and update them for inflation, income changes and family changes.",
+            "Use annual step-up SIP whenever income increases instead of keeping the same contribution for many years.",
+            "If any plan feels heavy on the current budget, you may review the Achievable Timeline, adjust it gradually, and continue the plan comfortably as your monthly surplus improves.",
+            "Control non-essential expenses and redirect the saved amount toward your priority financial goals.",
+            "Keep emergency fund and insurance protection separate from lifestyle purchases and long-term wealth goals."
+          ],
+          "common_recommendations_subtitle": "Action points based on your current financial position and selected goals",
+          "common_recommendations_title": "Tejas Priority Recommendations",
+          "company_contact": {
+            "brand": "Tejas"
+          },
+          "customer": {
+            "age": 36,
+            "city": "Sample City",
+            "contact": "9000000001",
+            "email": "sample.user@example.com",
+            "full_name": "Sample User",
+            "monthly_expenses": "₹90,000",
+            "monthly_income": "₹2,50,000",
+            "monthly_savings": "₹1,20,000",
+            "name": "Sample User"
+          },
+          "database_status": {
+            "id": 0,
+            "saved": false,
+            "report_pdf_url": "",
+            "report_pdf_path": "",
+            "message": "Calculated by Tejas Planning Engine; persistence follows API processing"
+          },
+          "email_status": {
+            "message": "Email delivery is handled after report persistence/PDF generation",
+            "provider": "tejas_mailer",
+            "sent": false
+          },
+          "generated_at": "",
+          "goal_type_engine": true,
+          "insurance_investment": {
+            "asset_allocation": {
+              "Debt": "15%",
+              "Equity": "75%",
+              "Gold / Alternatives": "10%"
+            },
+            "gap_summary": {
+              "Gap Status": "Action Required",
+              "Total Existing Cover": "₹0",
+              "Total Protection Gap": "₹4,95,00,000",
+              "Total Recommended Cover": "₹4,95,00,000",
+              "gap_value": 49500000
+            },
+            "insurance_gap_rows": [
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Life / Term Insurance",
+                "Protection Gap": "₹3,00,00,000",
+                "Recommended Cover": "₹3,00,00,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Health Insurance",
+                "Protection Gap": "₹15,00,000",
+                "Recommended Cover": "₹15,00,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Critical Illness Insurance",
+                "Protection Gap": "₹30,00,000",
+                "Recommended Cover": "₹30,00,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Personal Accident Insurance",
+                "Protection Gap": "₹1,50,00,000",
+                "Recommended Cover": "₹1,50,00,000"
+              }
+            ],
+            "interpretation": [
+              "Family definition considered: Self.",
+              "Total members considered for protection planning: 1.",
+              "Total family monthly income considered: ₹2,50,000.",
+              "Total recommended insurance cover across protection areas: ₹4,95,00,000.",
+              "Total existing insurance cover entered by customer: ₹0.",
+              "Total Tejas identified protection gap: ₹4,95,00,000.",
+              "Monthly surplus considered for investment planning: ₹1,60,000.",
+              "Asset allocation is based on selected risk appetite: High."
+            ],
+            "investment_rows": [
+              {
+                "Investment Bucket": "Emergency Fund",
+                "Monthly Allocation": "₹32,000",
+                "Purpose": "Safety and liquidity",
+                "Suggested Product Type": "Liquid fund / Sweep FD"
+              },
+              {
+                "Investment Bucket": "Goal SIP",
+                "Monthly Allocation": "₹80,000",
+                "Purpose": "Goal funding",
+                "Suggested Product Type": "Diversified SIP portfolio"
+              },
+              {
+                "Investment Bucket": "Long-term Wealth SIP",
+                "Monthly Allocation": "₹48,000",
+                "Purpose": "Long-term wealth creation",
+                "Suggested Product Type": "75% Equity, 15% Debt, 10% Gold"
+              }
+            ]
+          },
+          "pdf_status": {
+            "saved": false,
+            "report_pdf_url": "",
+            "report_pdf_path": ""
+          },
+          "priority_roadmap": [
+            "Vacation Plan: target 6 Months, required monthly contribution ₹33,333"
+          ],
+          "report_pdf_path": "",
+          "report_pdf_url": "",
+          "reports": [
+            {
+              "type": "instant",
+              "title": "Vacation Plan",
+              "priority": "High",
+              "sub_title": "Vacation Plan",
+              "recommendations": [
+                "Review the goal amount and 6.00% inflation assumption annually.",
+                "Maintain the required contribution and review progress at least annually.",
+                "Prefer low-volatility/liquid instruments because the goal horizon is short."
+              ],
+              "summary_title": "Goal Summary",
+              "summary": {
+                "goal_name": "Vacation Plan",
+                "goal_type": "Instant Goal",
+                "target_amount": "₹2,00,000",
+                "target_horizon": "6 Months",
+                "timeline": "6 Months"
+              },
+              "assumptions": {
+                "expected_return": "10% p.a.",
+                "inflation_used": "6% p.a.",
+                "planning_style": "Goal based SIP planning"
+              },
+              "feasibility": {
+                "title": "Tejas Planning \u0026 Income Gap Analysis",
+                "ai_advisory_note": "Congratulations! Your current monthly savings are sufficient to achieve this goal within the selected timeline. Maintain your current savings plan to stay on track toward your goal.",
+                "achievable_timeline_with_savings": "6 Months",
+                "current_monthly_savings": "₹1,20,000",
+                "extra_time_required": "No extra time required",
+                "required_monthly_income": "₹1,23,333",
+                "selected_timeline": "6 Months"
+              },
+              "table": [
+                {
+                  "goal": "Vacation Plan",
+                  "goal_type": "Instant Goal",
+                  "future_corpus_needed": "₹2,05,913",
+                  "lumpsum_needed_today": "₹1,96,330",
+                  "monthly_saving_required": "₹33,333",
+                  "years_months_left": "6 Months"
+                }
+              ]
+            }
+          ],
+          "score": {
+            "value": 77,
+            "label": "High"
+          },
+          "summary": {
+            "points": [
+              "Total monthly income is ₹2,50,000, giving this report its main cashflow base.",
+              "Monthly expenses are ₹90,000 and monthly savings are ₹1,20,000, and remaining funds are ₹40,000.",
+              "Current position is assessed as High.",
+              "1 selected goal(s) are calculated by the Tejas Planning Engine using the applicable goal assumptions.",
+              "Savings ratio is 48.0% and expense ratio is 36.0% of monthly income."
+            ],
+            "title": "Customer Financial Snapshot"
+          }
+        },
+        "message": "Financial plan calculated successfully by Tejas Planning Engine"
+      }
+    },
+    {
+      "name": "risk_low",
+      "request": {
+        "goal_selection_mode": "create_your_own",
+        "full_name": "Sample User",
+        "contact": "9000000001",
+        "email": "sample.user@example.com",
+        "dob": "15/03/1990",
+        "city": "Sample City",
+        "marital_status": "single",
+        "dependents": "0",
+        "children_count": "0",
+        "spouse_income": "0",
+        "risk_appetite": "low",
+        "investment_experience": "Beginner",
+        "existing_life_term": "no",
+        "existing_health": "no",
+        "existing_critical": "no",
+        "existing_personal": "no",
+        "existing_life_term_cover": "0",
+        "existing_health_cover": "0",
+        "existing_critical_cover": "0",
+        "existing_personal_cover": "0",
+        "monthly_income": "80000",
+        "monthly_expenses": "30000",
+        "monthly_savings": "40000",
+        "selected_goals_json": [
+          {
+            "key": "wealth",
+            "label": "Wealth Creation",
+            "type": "long",
+            "timeline": "20 Years",
+            "amount": 10000000,
+            "years": 20
+          }
+        ]
+      },
+      "response": {
+        "success": true,
+        "data": {
+          "common_recommendations": [
+            "If current savings are lower than the required SIP, either extend the timeline or increase monthly income/surplus as shown in the feasibility analysis.",
+            "Review all goal values at least once every year and update them for inflation, income changes and family changes.",
+            "Use annual step-up SIP whenever income increases instead of keeping the same contribution for many years.",
+            "If any plan feels heavy on the current budget, you may review the Achievable Timeline, adjust it gradually, and continue the plan comfortably as your monthly surplus improves.",
+            "Control non-essential expenses and redirect the saved amount toward your priority financial goals.",
+            "Keep emergency fund and insurance protection separate from lifestyle purchases and long-term wealth goals."
+          ],
+          "common_recommendations_subtitle": "Action points based on your current financial position and selected goals",
+          "common_recommendations_title": "Tejas Priority Recommendations",
+          "company_contact": {
+            "brand": "Tejas"
+          },
+          "customer": {
+            "age": 36,
+            "city": "Sample City",
+            "contact": "9000000001",
+            "email": "sample.user@example.com",
+            "full_name": "Sample User",
+            "monthly_expenses": "₹30,000",
+            "monthly_income": "₹80,000",
+            "monthly_savings": "₹40,000",
+            "name": "Sample User"
+          },
+          "database_status": {
+            "id": 0,
+            "saved": false,
+            "report_pdf_url": "",
+            "report_pdf_path": "",
+            "message": "Calculated by Tejas Planning Engine; persistence follows API processing"
+          },
+          "email_status": {
+            "message": "Email delivery is handled after report persistence/PDF generation",
+            "provider": "tejas_mailer",
+            "sent": false
+          },
+          "generated_at": "",
+          "goal_type_engine": true,
+          "insurance_investment": {
+            "asset_allocation": {
+              "Debt": "60%",
+              "Equity": "30%",
+              "Gold / Alternatives": "10%"
+            },
+            "gap_summary": {
+              "Gap Status": "Action Required",
+              "Total Existing Cover": "₹0",
+              "Total Protection Gap": "₹1,58,60,000",
+              "Total Recommended Cover": "₹1,58,60,000",
+              "gap_value": 15860000
+            },
+            "insurance_gap_rows": [
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Life / Term Insurance",
+                "Protection Gap": "₹96,00,000",
+                "Recommended Cover": "₹96,00,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Health Insurance",
+                "Protection Gap": "₹5,00,000",
+                "Recommended Cover": "₹5,00,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Critical Illness Insurance",
+                "Protection Gap": "₹9,60,000",
+                "Recommended Cover": "₹9,60,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Personal Accident Insurance",
+                "Protection Gap": "₹48,00,000",
+                "Recommended Cover": "₹48,00,000"
+              }
+            ],
+            "interpretation": [
+              "Family definition considered: Self.",
+              "Total members considered for protection planning: 1.",
+              "Total family monthly income considered: ₹80,000.",
+              "Total recommended insurance cover across protection areas: ₹1,58,60,000.",
+              "Total existing insurance cover entered by customer: ₹0.",
+              "Total Tejas identified protection gap: ₹1,58,60,000.",
+              "Monthly surplus considered for investment planning: ₹50,000.",
+              "Asset allocation is based on selected risk appetite: Low."
+            ],
+            "investment_rows": [
+              {
+                "Investment Bucket": "Emergency Fund",
+                "Monthly Allocation": "₹10,000",
+                "Purpose": "Safety and liquidity",
+                "Suggested Product Type": "Liquid fund / Sweep FD"
+              },
+              {
+                "Investment Bucket": "Goal SIP",
+                "Monthly Allocation": "₹25,000",
+                "Purpose": "Goal funding",
+                "Suggested Product Type": "Diversified SIP portfolio"
+              },
+              {
+                "Investment Bucket": "Long-term Wealth SIP",
+                "Monthly Allocation": "₹15,000",
+                "Purpose": "Long-term wealth creation",
+                "Suggested Product Type": "30% Equity, 60% Debt, 10% Gold"
+              }
+            ]
+          },
+          "pdf_status": {
+            "saved": false,
+            "report_pdf_url": "",
+            "report_pdf_path": ""
+          },
+          "priority_roadmap": [
+            "Wealth Creation: target 20 Years, required monthly contribution ₹32,099"
+          ],
+          "report_pdf_path": "",
+          "report_pdf_url": "",
+          "reports": [
+            {
+              "type": "long",
+              "title": "Wealth Creation",
+              "priority": "High",
+              "sub_title": "Wealth Creation",
+              "recommendations": [
+                "Review the goal amount and 6.00% inflation assumption annually.",
+                "Maintain the required contribution and review progress at least annually."
+              ],
+              "summary_title": "Goal Summary",
+              "summary": {
+                "goal_name": "Wealth Creation",
+                "goal_type": "Long-Term Goal",
+                "target_amount": "₹1,00,00,000",
+                "target_horizon": "20 Years",
+                "timeline": "20 Years"
+              },
+              "assumptions": {
+                "expected_return": "12% p.a.",
+                "inflation_used": "6% p.a.",
+                "planning_style": "Goal based SIP planning"
+              },
+              "feasibility": {
+                "title": "Tejas Planning \u0026 Income Gap Analysis",
+                "ai_advisory_note": "Congratulations! Your current monthly savings are sufficient to achieve this goal within the selected timeline. Maintain your current savings plan to stay on track toward your goal.",
+                "achievable_timeline_with_savings": "20 Years",
+                "current_monthly_savings": "₹40,000",
+                "extra_time_required": "No extra time required",
+                "required_monthly_income": "₹62,099",
+                "selected_timeline": "20 Years"
+              },
+              "table": [
+                {
+                  "goal": "Wealth Creation",
+                  "goal_type": "Long-Term Goal",
+                  "future_corpus_needed": "₹3,20,71,355",
+                  "lumpsum_needed_today": "₹33,24,734",
+                  "monthly_saving_required": "₹32,099",
+                  "years_months_left": "20 Years"
+                }
+              ]
+            }
+          ],
+          "score": {
+            "value": 72,
+            "label": "Average"
+          },
+          "summary": {
+            "points": [
+              "Total monthly income is ₹80,000, giving this report its main cashflow base.",
+              "Monthly expenses are ₹30,000 and monthly savings are ₹40,000, and remaining funds are ₹10,000.",
+              "Current position is assessed as Average.",
+              "1 selected goal(s) are calculated by the Tejas Planning Engine using the applicable goal assumptions.",
+              "Savings ratio is 50.0% and expense ratio is 37.5% of monthly income."
+            ],
+            "title": "Customer Financial Snapshot"
+          }
+        },
+        "message": "Financial plan calculated successfully by Tejas Planning Engine"
+      }
+    },
+    {
+      "name": "single_infeasible",
+      "request": {
+        "goal_selection_mode": "create_your_own",
+        "full_name": "Sample User",
+        "contact": "9000000001",
+        "email": "sample.user@example.com",
+        "dob": "15/03/1990",
+        "city": "Sample City",
+        "marital_status": "single",
+        "dependents": "0",
+        "children_count": "0",
+        "spouse_income": "0",
+        "risk_appetite": "medium",
+        "investment_experience": "Intermediate",
+        "existing_life_term": "no",
+        "existing_health": "no",
+        "existing_critical": "no",
+        "existing_personal": "no",
+        "existing_life_term_cover": "0",
+        "existing_health_cover": "0",
+        "existing_critical_cover": "0",
+        "existing_personal_cover": "0",
+        "monthly_income": "50000",
+        "monthly_expenses": "45000",
+        "monthly_savings": "5000",
+        "selected_goals_json": [
+          {
+            "key": "home_purchase",
+            "label": "Home Purchase / Home Upgrade",
+            "type": "short",
+            "timeline": "5 Years",
+            "amount": 5000000,
+            "years": 5
+          }
+        ]
+      },
+      "response": {
+        "success": true,
+        "data": {
+          "common_recommendations": [
+            "If current savings are lower than the required SIP, either extend the timeline or increase monthly income/surplus as shown in the feasibility analysis.",
+            "Review all goal values at least once every year and update them for inflation, income changes and family changes.",
+            "Use annual step-up SIP whenever income increases instead of keeping the same contribution for many years.",
+            "If any plan feels heavy on the current budget, you may review the Achievable Timeline, adjust it gradually, and continue the plan comfortably as your monthly surplus improves.",
+            "Control non-essential expenses and redirect the saved amount toward your priority financial goals.",
+            "Keep emergency fund and insurance protection separate from lifestyle purchases and long-term wealth goals."
+          ],
+          "common_recommendations_subtitle": "Action points based on your current financial position and selected goals",
+          "common_recommendations_title": "Tejas Priority Recommendations",
+          "company_contact": {
+            "brand": "Tejas"
+          },
+          "customer": {
+            "age": 36,
+            "city": "Sample City",
+            "contact": "9000000001",
+            "email": "sample.user@example.com",
+            "full_name": "Sample User",
+            "monthly_expenses": "₹45,000",
+            "monthly_income": "₹50,000",
+            "monthly_savings": "₹5,000",
+            "name": "Sample User"
+          },
+          "database_status": {
+            "id": 0,
+            "saved": false,
+            "report_pdf_url": "",
+            "report_pdf_path": "",
+            "message": "Calculated by Tejas Planning Engine; persistence follows API processing"
+          },
+          "email_status": {
+            "message": "Email delivery is handled after report persistence/PDF generation",
+            "provider": "tejas_mailer",
+            "sent": false
+          },
+          "generated_at": "",
+          "goal_type_engine": true,
+          "insurance_investment": {
+            "asset_allocation": {
+              "Debt": "30%",
+              "Equity": "60%",
+              "Gold / Alternatives": "10%"
+            },
+            "gap_summary": {
+              "Gap Status": "Action Required",
+              "Total Existing Cover": "₹0",
+              "Total Protection Gap": "₹1,01,00,000",
+              "Total Recommended Cover": "₹1,01,00,000",
+              "gap_value": 10100000
+            },
+            "insurance_gap_rows": [
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Life / Term Insurance",
+                "Protection Gap": "₹60,00,000",
+                "Recommended Cover": "₹60,00,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Health Insurance",
+                "Protection Gap": "₹5,00,000",
+                "Recommended Cover": "₹5,00,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Critical Illness Insurance",
+                "Protection Gap": "₹6,00,000",
+                "Recommended Cover": "₹6,00,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Personal Accident Insurance",
+                "Protection Gap": "₹30,00,000",
+                "Recommended Cover": "₹30,00,000"
+              }
+            ],
+            "interpretation": [
+              "Family definition considered: Self.",
+              "Total members considered for protection planning: 1.",
+              "Total family monthly income considered: ₹50,000.",
+              "Total recommended insurance cover across protection areas: ₹1,01,00,000.",
+              "Total existing insurance cover entered by customer: ₹0.",
+              "Total Tejas identified protection gap: ₹1,01,00,000.",
+              "Monthly surplus considered for investment planning: ₹5,000.",
+              "Asset allocation is based on selected risk appetite: Medium."
+            ],
+            "investment_rows": [
+              {
+                "Investment Bucket": "Emergency Fund",
+                "Monthly Allocation": "₹1,000",
+                "Purpose": "Safety and liquidity",
+                "Suggested Product Type": "Liquid fund / Sweep FD"
+              },
+              {
+                "Investment Bucket": "Goal SIP",
+                "Monthly Allocation": "₹2,500",
+                "Purpose": "Goal funding",
+                "Suggested Product Type": "Diversified SIP portfolio"
+              },
+              {
+                "Investment Bucket": "Long-term Wealth SIP",
+                "Monthly Allocation": "₹1,500",
+                "Purpose": "Long-term wealth creation",
+                "Suggested Product Type": "60% Equity, 30% Debt, 10% Gold"
+              }
+            ]
+          },
+          "pdf_status": {
+            "saved": false,
+            "report_pdf_url": "",
+            "report_pdf_path": ""
+          },
+          "priority_roadmap": [
+            "Home Purchase / Home Upgrade: target 5 Years, required monthly contribution ₹83,382"
+          ],
+          "report_pdf_path": "",
+          "report_pdf_url": "",
+          "reports": [
+            {
+              "type": "short",
+              "title": "Home Purchase / Home Upgrade",
+              "priority": "High",
+              "sub_title": "Home Purchase / Home Upgrade",
+              "recommendations": [
+                "Review the goal amount and 6.00% inflation assumption annually.",
+                "Increase monthly surplus or extend the selected timeline."
+              ],
+              "summary_title": "Goal Summary",
+              "summary": {
+                "goal_name": "Home Purchase / Home Upgrade",
+                "goal_type": "Short-Term Goal",
+                "target_amount": "₹50,00,000",
+                "target_horizon": "5 Years",
+                "timeline": "5 Years"
+              },
+              "assumptions": {
+                "expected_return": "11% p.a.",
+                "inflation_used": "6% p.a.",
+                "planning_style": "Goal based SIP planning"
+              },
+              "feasibility": {
+                "title": "Tejas Planning \u0026 Income Gap Analysis",
+                "ai_advisory_note": "To achieve this goal within the fixed timeline, increase monthly investible surplus by the funding gap amount. This assumes monthly expenses remain unchanged and the additional income/surplus is invested toward this goal.",
+                "achievable_timeline_with_savings": "23 Years 7 Months",
+                "current_monthly_savings": "₹5,000",
+                "extra_time_required": "18 Years 7 Months",
+                "required_monthly_income": "₹1,28,382",
+                "selected_timeline": "5 Years"
+              },
+              "table": [
+                {
+                  "goal": "Home Purchase / Home Upgrade",
+                  "goal_type": "Short-Term Goal",
+                  "future_corpus_needed": "₹66,91,128",
+                  "lumpsum_needed_today": "₹39,70,859",
+                  "monthly_saving_required": "₹83,382",
+                  "years_months_left": "5 Years"
+                }
+              ]
+            }
+          ],
+          "score": {
+            "value": 39,
+            "label": "Low"
+          },
+          "summary": {
+            "points": [
+              "Total monthly income is ₹50,000, giving this report its main cashflow base.",
+              "Monthly expenses are ₹45,000 and monthly savings are ₹5,000, and remaining funds are ₹0.",
+              "Current position is assessed as Low.",
+              "1 selected goal(s) are calculated by the Tejas Planning Engine using the applicable goal assumptions.",
+              "Savings ratio is 10.0% and expense ratio is 90.0% of monthly income."
+            ],
+            "title": "Customer Financial Snapshot"
+          }
+        },
+        "message": "Financial plan calculated successfully by Tejas Planning Engine"
+      }
+    },
+    {
+      "name": "single_three_types",
+      "request": {
+        "goal_selection_mode": "create_your_own",
+        "full_name": "Sample User",
+        "contact": "9000000001",
+        "email": "sample.user@example.com",
+        "dob": "15/03/1990",
+        "city": "Sample City",
+        "marital_status": "single",
+        "dependents": "0",
+        "children_count": "0",
+        "spouse_income": "0",
+        "risk_appetite": "medium",
+        "investment_experience": "Intermediate",
+        "existing_life_term": "no",
+        "existing_health": "no",
+        "existing_critical": "no",
+        "existing_personal": "no",
+        "existing_life_term_cover": "0",
+        "existing_health_cover": "0",
+        "existing_critical_cover": "0",
+        "existing_personal_cover": "0",
+        "monthly_income": "100000",
+        "monthly_expenses": "40000",
+        "monthly_savings": "30000",
+        "selected_goals_json": [
+          {
+            "key": "iphone",
+            "label": "Phone",
+            "type": "instant",
+            "timeline": "12 Months",
+            "amount": 90000,
+            "months": 12
+          },
+          {
+            "key": "car_purchase",
+            "label": "Car Purchase",
+            "type": "short",
+            "timeline": "3 Years",
+            "amount": 1000000,
+            "years": 3
+          },
+          {
+            "key": "retirement",
+            "label": "Retirement Planning",
+            "type": "long",
+            "timeline": "25 Years",
+            "amount": 20000000,
+            "years": 25
+          }
+        ]
+      },
+      "response": {
+        "success": true,
+        "data": {
+          "common_recommendations": [
+            "If current savings are lower than the required SIP, either extend the timeline or increase monthly income/surplus as shown in the feasibility analysis.",
+            "Review all goal values at least once every year and update them for inflation, income changes and family changes.",
+            "Use annual step-up SIP whenever income increases instead of keeping the same contribution for many years.",
+            "If any plan feels heavy on the current budget, you may review the Achievable Timeline, adjust it gradually, and continue the plan comfortably as your monthly surplus improves.",
+            "Control non-essential expenses and redirect the saved amount toward your priority financial goals.",
+            "Keep emergency fund and insurance protection separate from lifestyle purchases and long-term wealth goals."
+          ],
+          "common_recommendations_subtitle": "Action points based on your current financial position and selected goals",
+          "common_recommendations_title": "Tejas Priority Recommendations",
+          "company_contact": {
+            "brand": "Tejas"
+          },
+          "customer": {
+            "age": 36,
+            "city": "Sample City",
+            "contact": "9000000001",
+            "email": "sample.user@example.com",
+            "full_name": "Sample User",
+            "monthly_expenses": "₹40,000",
+            "monthly_income": "₹1,00,000",
+            "monthly_savings": "₹30,000",
+            "name": "Sample User"
+          },
+          "database_status": {
+            "id": 0,
+            "saved": false,
+            "report_pdf_url": "",
+            "report_pdf_path": "",
+            "message": "Calculated by Tejas Planning Engine; persistence follows API processing"
+          },
+          "email_status": {
+            "message": "Email delivery is handled after report persistence/PDF generation",
+            "provider": "tejas_mailer",
+            "sent": false
+          },
+          "generated_at": "",
+          "goal_type_engine": true,
+          "insurance_investment": {
+            "asset_allocation": {
+              "Debt": "30%",
+              "Equity": "60%",
+              "Gold / Alternatives": "10%"
+            },
+            "gap_summary": {
+              "Gap Status": "Action Required",
+              "Total Existing Cover": "₹0",
+              "Total Protection Gap": "₹1,98,00,000",
+              "Total Recommended Cover": "₹1,98,00,000",
+              "gap_value": 19800000
+            },
+            "insurance_gap_rows": [
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Life / Term Insurance",
+                "Protection Gap": "₹1,20,00,000",
+                "Recommended Cover": "₹1,20,00,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Health Insurance",
+                "Protection Gap": "₹6,00,000",
+                "Recommended Cover": "₹6,00,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Critical Illness Insurance",
+                "Protection Gap": "₹12,00,000",
+                "Recommended Cover": "₹12,00,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Personal Accident Insurance",
+                "Protection Gap": "₹60,00,000",
+                "Recommended Cover": "₹60,00,000"
+              }
+            ],
+            "interpretation": [
+              "Family definition considered: Self.",
+              "Total members considered for protection planning: 1.",
+              "Total family monthly income considered: ₹1,00,000.",
+              "Total recommended insurance cover across protection areas: ₹1,98,00,000.",
+              "Total existing insurance cover entered by customer: ₹0.",
+              "Total Tejas identified protection gap: ₹1,98,00,000.",
+              "Monthly surplus considered for investment planning: ₹60,000.",
+              "Asset allocation is based on selected risk appetite: Medium."
+            ],
+            "investment_rows": [
+              {
+                "Investment Bucket": "Emergency Fund",
+                "Monthly Allocation": "₹12,000",
+                "Purpose": "Safety and liquidity",
+                "Suggested Product Type": "Liquid fund / Sweep FD"
+              },
+              {
+                "Investment Bucket": "Goal SIP",
+                "Monthly Allocation": "₹30,000",
+                "Purpose": "Goal funding",
+                "Suggested Product Type": "Diversified SIP portfolio"
+              },
+              {
+                "Investment Bucket": "Long-term Wealth SIP",
+                "Monthly Allocation": "₹18,000",
+                "Purpose": "Long-term wealth creation",
+                "Suggested Product Type": "60% Equity, 30% Debt, 10% Gold"
+              }
+            ]
+          },
+          "pdf_status": {
+            "saved": false,
+            "report_pdf_url": "",
+            "report_pdf_path": ""
+          },
+          "priority_roadmap": [
+            "Phone: target 12 Months, required monthly contribution ₹7,529",
+            "Car Purchase: target 3 Years, required monthly contribution ₹27,820",
+            "Retirement Planning: target 25 Years, required monthly contribution ₹45,234"
+          ],
+          "report_pdf_path": "",
+          "report_pdf_url": "",
+          "reports": [
+            {
+              "type": "instant",
+              "title": "Phone",
+              "priority": "High",
+              "sub_title": "Phone",
+              "recommendations": [
+                "Review the goal amount and 6.00% inflation assumption annually.",
+                "Maintain the required contribution and review progress at least annually.",
+                "Prefer low-volatility/liquid instruments because the goal horizon is short."
+              ],
+              "summary_title": "Goal Summary",
+              "summary": {
+                "goal_name": "Phone",
+                "goal_type": "Instant Goal",
+                "target_amount": "₹90,000",
+                "target_horizon": "12 Months",
+                "timeline": "12 Months"
+              },
+              "assumptions": {
+                "expected_return": "10% p.a.",
+                "inflation_used": "6% p.a.",
+                "planning_style": "Goal based SIP planning"
+              },
+              "feasibility": {
+                "title": "Tejas Planning \u0026 Income Gap Analysis",
+                "ai_advisory_note": "Congratulations! Your current monthly savings are sufficient to achieve this goal within the selected timeline. Maintain your current savings plan to stay on track toward your goal.",
+                "achievable_timeline_with_savings": "1 Year",
+                "current_monthly_savings": "₹30,000",
+                "extra_time_required": "No extra time required",
+                "required_monthly_income": "₹47,529",
+                "selected_timeline": "12 Months"
+              },
+              "table": [
+                {
+                  "goal": "Phone",
+                  "goal_type": "Instant Goal",
+                  "future_corpus_needed": "₹95,400",
+                  "lumpsum_needed_today": "₹86,727",
+                  "monthly_saving_required": "₹7,529",
+                  "years_months_left": "12 Months"
+                }
+              ]
+            },
+            {
+              "type": "short",
+              "title": "Car Purchase",
+              "priority": "Medium",
+              "sub_title": "Car Purchase",
+              "recommendations": [
+                "Review the goal amount and 6.00% inflation assumption annually.",
+                "Maintain the required contribution and review progress at least annually."
+              ],
+              "summary_title": "Goal Summary",
+              "summary": {
+                "goal_name": "Car Purchase",
+                "goal_type": "Short-Term Goal",
+                "target_amount": "₹10,00,000",
+                "target_horizon": "3 Years",
+                "timeline": "3 Years"
+              },
+              "assumptions": {
+                "expected_return": "11% p.a.",
+                "inflation_used": "6% p.a.",
+                "planning_style": "Goal based SIP planning"
+              },
+              "feasibility": {
+                "title": "Tejas Planning \u0026 Income Gap Analysis",
+                "ai_advisory_note": "Congratulations! Your current monthly savings are sufficient to achieve this goal within the selected timeline. Maintain your current savings plan to stay on track toward your goal.",
+                "achievable_timeline_with_savings": "3 Years",
+                "current_monthly_savings": "₹30,000",
+                "extra_time_required": "No extra time required",
+                "required_monthly_income": "₹67,820",
+                "selected_timeline": "3 Years"
+              },
+              "table": [
+                {
+                  "goal": "Car Purchase",
+                  "goal_type": "Short-Term Goal",
+                  "future_corpus_needed": "₹11,91,016",
+                  "lumpsum_needed_today": "₹8,70,861",
+                  "monthly_saving_required": "₹27,820",
+                  "years_months_left": "3 Years"
+                }
+              ]
+            },
+            {
+              "type": "long",
+              "title": "Retirement Planning",
+              "priority": "Medium",
+              "sub_title": "Retirement Planning",
+              "recommendations": [
+                "Review the goal amount and 6.00% inflation assumption annually.",
+                "Increase monthly surplus or extend the selected timeline."
+              ],
+              "summary_title": "Goal Summary",
+              "summary": {
+                "goal_name": "Retirement Planning",
+                "goal_type": "Long-Term Goal",
+                "target_amount": "₹2,00,00,000",
+                "target_horizon": "25 Years",
+                "timeline": "25 Years"
+              },
+              "assumptions": {
+                "expected_return": "12% p.a.",
+                "inflation_used": "6% p.a.",
+                "planning_style": "Goal based SIP planning"
+              },
+              "feasibility": {
+                "title": "Tejas Planning \u0026 Income Gap Analysis",
+                "ai_advisory_note": "To achieve this goal within the fixed timeline, increase monthly investible surplus by the funding gap amount. This assumes monthly expenses remain unchanged and the additional income/surplus is invested toward this goal.",
+                "achievable_timeline_with_savings": "28 Years 4 Months",
+                "current_monthly_savings": "₹30,000",
+                "extra_time_required": "3 Years 4 Months",
+                "required_monthly_income": "₹85,234",
+                "selected_timeline": "25 Years"
+              },
+              "table": [
+                {
+                  "goal": "Retirement Planning",
+                  "goal_type": "Long-Term Goal",
+                  "future_corpus_needed": "₹8,58,37,414",
+                  "lumpsum_needed_today": "₹50,49,241",
+                  "monthly_saving_required": "₹45,234",
+                  "years_months_left": "25 Years"
+                }
+              ]
+            }
+          ],
+          "score": {
+            "value": 70,
+            "label": "Average"
+          },
+          "summary": {
+            "points": [
+              "Total monthly income is ₹1,00,000, giving this report its main cashflow base.",
+              "Monthly expenses are ₹40,000 and monthly savings are ₹30,000, and remaining funds are ₹30,000.",
+              "Current position is assessed as Average.",
+              "3 selected goal(s) are calculated by the Tejas Planning Engine using the applicable goal assumptions.",
+              "Savings ratio is 30.0% and expense ratio is 40.0% of monthly income."
+            ],
+            "title": "Customer Financial Snapshot"
+          }
+        },
+        "message": "Financial plan calculated successfully by Tejas Planning Engine"
+      }
+    },
+    {
+      "name": "string_years",
+      "request": {
+        "goal_selection_mode": "create_your_own",
+        "full_name": "Sample User",
+        "contact": "9000000001",
+        "email": "sample.user@example.com",
+        "dob": "15/03/1990",
+        "city": "Sample City",
+        "marital_status": "single",
+        "dependents": "0",
+        "children_count": "0",
+        "spouse_income": "0",
+        "risk_appetite": "medium",
+        "investment_experience": "Intermediate",
+        "existing_life_term": "no",
+        "existing_health": "no",
+        "existing_critical": "no",
+        "existing_personal": "no",
+        "existing_life_term_cover": "0",
+        "existing_health_cover": "0",
+        "existing_critical_cover": "0",
+        "existing_personal_cover": "0",
+        "monthly_income": "90000",
+        "monthly_expenses": "35000",
+        "monthly_savings": "40000",
+        "selected_goals_json": [
+          {
+            "key": "car_purchase",
+            "label": "Car Purchase",
+            "type": "short",
+            "timeline": "3 Years",
+            "amount": 1000000,
+            "years": "3",
+            "months": ""
+          }
+        ]
+      },
+      "response": {
+        "success": true,
+        "data": {
+          "common_recommendations": [
+            "If current savings are lower than the required SIP, either extend the timeline or increase monthly income/surplus as shown in the feasibility analysis.",
+            "Review all goal values at least once every year and update them for inflation, income changes and family changes.",
+            "Use annual step-up SIP whenever income increases instead of keeping the same contribution for many years.",
+            "If any plan feels heavy on the current budget, you may review the Achievable Timeline, adjust it gradually, and continue the plan comfortably as your monthly surplus improves.",
+            "Control non-essential expenses and redirect the saved amount toward your priority financial goals.",
+            "Keep emergency fund and insurance protection separate from lifestyle purchases and long-term wealth goals."
+          ],
+          "common_recommendations_subtitle": "Action points based on your current financial position and selected goals",
+          "common_recommendations_title": "Tejas Priority Recommendations",
+          "company_contact": {
+            "brand": "Tejas"
+          },
+          "customer": {
+            "age": 36,
+            "city": "Sample City",
+            "contact": "9000000001",
+            "email": "sample.user@example.com",
+            "full_name": "Sample User",
+            "monthly_expenses": "₹35,000",
+            "monthly_income": "₹90,000",
+            "monthly_savings": "₹40,000",
+            "name": "Sample User"
+          },
+          "database_status": {
+            "id": 0,
+            "saved": false,
+            "report_pdf_url": "",
+            "report_pdf_path": "",
+            "message": "Calculated by Tejas Planning Engine; persistence follows API processing"
+          },
+          "email_status": {
+            "message": "Email delivery is handled after report persistence/PDF generation",
+            "provider": "tejas_mailer",
+            "sent": false
+          },
+          "generated_at": "",
+          "goal_type_engine": true,
+          "insurance_investment": {
+            "asset_allocation": {
+              "Debt": "30%",
+              "Equity": "60%",
+              "Gold / Alternatives": "10%"
+            },
+            "gap_summary": {
+              "Gap Status": "Action Required",
+              "Total Existing Cover": "₹0",
+              "Total Protection Gap": "₹1,78,20,000",
+              "Total Recommended Cover": "₹1,78,20,000",
+              "gap_value": 17820000
+            },
+            "insurance_gap_rows": [
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Life / Term Insurance",
+                "Protection Gap": "₹1,08,00,000",
+                "Recommended Cover": "₹1,08,00,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Health Insurance",
+                "Protection Gap": "₹5,40,000",
+                "Recommended Cover": "₹5,40,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Critical Illness Insurance",
+                "Protection Gap": "₹10,80,000",
+                "Recommended Cover": "₹10,80,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Personal Accident Insurance",
+                "Protection Gap": "₹54,00,000",
+                "Recommended Cover": "₹54,00,000"
+              }
+            ],
+            "interpretation": [
+              "Family definition considered: Self.",
+              "Total members considered for protection planning: 1.",
+              "Total family monthly income considered: ₹90,000.",
+              "Total recommended insurance cover across protection areas: ₹1,78,20,000.",
+              "Total existing insurance cover entered by customer: ₹0.",
+              "Total Tejas identified protection gap: ₹1,78,20,000.",
+              "Monthly surplus considered for investment planning: ₹55,000.",
+              "Asset allocation is based on selected risk appetite: Medium."
+            ],
+            "investment_rows": [
+              {
+                "Investment Bucket": "Emergency Fund",
+                "Monthly Allocation": "₹11,000",
+                "Purpose": "Safety and liquidity",
+                "Suggested Product Type": "Liquid fund / Sweep FD"
+              },
+              {
+                "Investment Bucket": "Goal SIP",
+                "Monthly Allocation": "₹27,500",
+                "Purpose": "Goal funding",
+                "Suggested Product Type": "Diversified SIP portfolio"
+              },
+              {
+                "Investment Bucket": "Long-term Wealth SIP",
+                "Monthly Allocation": "₹16,500",
+                "Purpose": "Long-term wealth creation",
+                "Suggested Product Type": "60% Equity, 30% Debt, 10% Gold"
+              }
+            ]
+          },
+          "pdf_status": {
+            "saved": false,
+            "report_pdf_url": "",
+            "report_pdf_path": ""
+          },
+          "priority_roadmap": [
+            "Car Purchase: target 3 Years, required monthly contribution ₹27,820"
+          ],
+          "report_pdf_path": "",
+          "report_pdf_url": "",
+          "reports": [
+            {
+              "type": "short",
+              "title": "Car Purchase",
+              "priority": "High",
+              "sub_title": "Car Purchase",
+              "recommendations": [
+                "Review the goal amount and 6.00% inflation assumption annually.",
+                "Maintain the required contribution and review progress at least annually."
+              ],
+              "summary_title": "Goal Summary",
+              "summary": {
+                "goal_name": "Car Purchase",
+                "goal_type": "Short-Term Goal",
+                "target_amount": "₹10,00,000",
+                "target_horizon": "3 Years",
+                "timeline": "3 Years"
+              },
+              "assumptions": {
+                "expected_return": "11% p.a.",
+                "inflation_used": "6% p.a.",
+                "planning_style": "Goal based SIP planning"
+              },
+              "feasibility": {
+                "title": "Tejas Planning \u0026 Income Gap Analysis",
+                "ai_advisory_note": "Congratulations! Your current monthly savings are sufficient to achieve this goal within the selected timeline. Maintain your current savings plan to stay on track toward your goal.",
+                "achievable_timeline_with_savings": "3 Years",
+                "current_monthly_savings": "₹40,000",
+                "extra_time_required": "No extra time required",
+                "required_monthly_income": "₹62,820",
+                "selected_timeline": "3 Years"
+              },
+              "table": [
+                {
+                  "goal": "Car Purchase",
+                  "goal_type": "Short-Term Goal",
+                  "future_corpus_needed": "₹11,91,016",
+                  "lumpsum_needed_today": "₹8,70,861",
+                  "monthly_saving_required": "₹27,820",
+                  "years_months_left": "3 Years"
+                }
+              ]
+            }
+          ],
+          "score": {
+            "value": 75,
+            "label": "High"
+          },
+          "summary": {
+            "points": [
+              "Total monthly income is ₹90,000, giving this report its main cashflow base.",
+              "Monthly expenses are ₹35,000 and monthly savings are ₹40,000, and remaining funds are ₹15,000.",
+              "Current position is assessed as High.",
+              "1 selected goal(s) are calculated by the Tejas Planning Engine using the applicable goal assumptions.",
+              "Savings ratio is 44.4% and expense ratio is 38.9% of monthly income."
+            ],
+            "title": "Customer Financial Snapshot"
+          }
+        },
+        "message": "Financial plan calculated successfully by Tejas Planning Engine"
+      }
+    },
+    {
+      "name": "stringified_goals",
+      "request": {
+        "goal_selection_mode": "create_your_own",
+        "full_name": "Sample User",
+        "contact": "9000000001",
+        "email": "sample.user@example.com",
+        "dob": "15/03/1990",
+        "city": "Sample City",
+        "marital_status": "single",
+        "dependents": "0",
+        "children_count": "0",
+        "spouse_income": "0",
+        "risk_appetite": "medium",
+        "investment_experience": "Intermediate",
+        "existing_life_term": "no",
+        "existing_health": "no",
+        "existing_critical": "no",
+        "existing_personal": "no",
+        "existing_life_term_cover": "0",
+        "existing_health_cover": "0",
+        "existing_critical_cover": "0",
+        "existing_personal_cover": "0",
+        "monthly_income": "90000",
+        "monthly_expenses": "35000",
+        "monthly_savings": "40000",
+        "selected_goals_json": "[{\"key\":\"car_purchase\",\"label\":\"Car Purchase\",\"type\":\"short\",\"timeline\":\"3 Years\",\"amount\":1000000,\"years\":3}]"
+      },
+      "response": {
+        "success": true,
+        "data": {
+          "common_recommendations": [
+            "If current savings are lower than the required SIP, either extend the timeline or increase monthly income/surplus as shown in the feasibility analysis.",
+            "Review all goal values at least once every year and update them for inflation, income changes and family changes.",
+            "Use annual step-up SIP whenever income increases instead of keeping the same contribution for many years.",
+            "If any plan feels heavy on the current budget, you may review the Achievable Timeline, adjust it gradually, and continue the plan comfortably as your monthly surplus improves.",
+            "Control non-essential expenses and redirect the saved amount toward your priority financial goals.",
+            "Keep emergency fund and insurance protection separate from lifestyle purchases and long-term wealth goals."
+          ],
+          "common_recommendations_subtitle": "Action points based on your current financial position and selected goals",
+          "common_recommendations_title": "Tejas Priority Recommendations",
+          "company_contact": {
+            "brand": "Tejas"
+          },
+          "customer": {
+            "age": 36,
+            "city": "Sample City",
+            "contact": "9000000001",
+            "email": "sample.user@example.com",
+            "full_name": "Sample User",
+            "monthly_expenses": "₹35,000",
+            "monthly_income": "₹90,000",
+            "monthly_savings": "₹40,000",
+            "name": "Sample User"
+          },
+          "database_status": {
+            "id": 0,
+            "saved": false,
+            "report_pdf_url": "",
+            "report_pdf_path": "",
+            "message": "Calculated by Tejas Planning Engine; persistence follows API processing"
+          },
+          "email_status": {
+            "message": "Email delivery is handled after report persistence/PDF generation",
+            "provider": "tejas_mailer",
+            "sent": false
+          },
+          "generated_at": "",
+          "goal_type_engine": true,
+          "insurance_investment": {
+            "asset_allocation": {
+              "Debt": "30%",
+              "Equity": "60%",
+              "Gold / Alternatives": "10%"
+            },
+            "gap_summary": {
+              "Gap Status": "Action Required",
+              "Total Existing Cover": "₹0",
+              "Total Protection Gap": "₹1,78,20,000",
+              "Total Recommended Cover": "₹1,78,20,000",
+              "gap_value": 17820000
+            },
+            "insurance_gap_rows": [
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Life / Term Insurance",
+                "Protection Gap": "₹1,08,00,000",
+                "Recommended Cover": "₹1,08,00,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Health Insurance",
+                "Protection Gap": "₹5,40,000",
+                "Recommended Cover": "₹5,40,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Critical Illness Insurance",
+                "Protection Gap": "₹10,80,000",
+                "Recommended Cover": "₹10,80,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Personal Accident Insurance",
+                "Protection Gap": "₹54,00,000",
+                "Recommended Cover": "₹54,00,000"
+              }
+            ],
+            "interpretation": [
+              "Family definition considered: Self.",
+              "Total members considered for protection planning: 1.",
+              "Total family monthly income considered: ₹90,000.",
+              "Total recommended insurance cover across protection areas: ₹1,78,20,000.",
+              "Total existing insurance cover entered by customer: ₹0.",
+              "Total Tejas identified protection gap: ₹1,78,20,000.",
+              "Monthly surplus considered for investment planning: ₹55,000.",
+              "Asset allocation is based on selected risk appetite: Medium."
+            ],
+            "investment_rows": [
+              {
+                "Investment Bucket": "Emergency Fund",
+                "Monthly Allocation": "₹11,000",
+                "Purpose": "Safety and liquidity",
+                "Suggested Product Type": "Liquid fund / Sweep FD"
+              },
+              {
+                "Investment Bucket": "Goal SIP",
+                "Monthly Allocation": "₹27,500",
+                "Purpose": "Goal funding",
+                "Suggested Product Type": "Diversified SIP portfolio"
+              },
+              {
+                "Investment Bucket": "Long-term Wealth SIP",
+                "Monthly Allocation": "₹16,500",
+                "Purpose": "Long-term wealth creation",
+                "Suggested Product Type": "60% Equity, 30% Debt, 10% Gold"
+              }
+            ]
+          },
+          "pdf_status": {
+            "saved": false,
+            "report_pdf_url": "",
+            "report_pdf_path": ""
+          },
+          "priority_roadmap": [
+            "Car Purchase: target 3 Years, required monthly contribution ₹27,820"
+          ],
+          "report_pdf_path": "",
+          "report_pdf_url": "",
+          "reports": [
+            {
+              "type": "short",
+              "title": "Car Purchase",
+              "priority": "High",
+              "sub_title": "Car Purchase",
+              "recommendations": [
+                "Review the goal amount and 6.00% inflation assumption annually.",
+                "Maintain the required contribution and review progress at least annually."
+              ],
+              "summary_title": "Goal Summary",
+              "summary": {
+                "goal_name": "Car Purchase",
+                "goal_type": "Short-Term Goal",
+                "target_amount": "₹10,00,000",
+                "target_horizon": "3 Years",
+                "timeline": "3 Years"
+              },
+              "assumptions": {
+                "expected_return": "11% p.a.",
+                "inflation_used": "6% p.a.",
+                "planning_style": "Goal based SIP planning"
+              },
+              "feasibility": {
+                "title": "Tejas Planning \u0026 Income Gap Analysis",
+                "ai_advisory_note": "Congratulations! Your current monthly savings are sufficient to achieve this goal within the selected timeline. Maintain your current savings plan to stay on track toward your goal.",
+                "achievable_timeline_with_savings": "3 Years",
+                "current_monthly_savings": "₹40,000",
+                "extra_time_required": "No extra time required",
+                "required_monthly_income": "₹62,820",
+                "selected_timeline": "3 Years"
+              },
+              "table": [
+                {
+                  "goal": "Car Purchase",
+                  "goal_type": "Short-Term Goal",
+                  "future_corpus_needed": "₹11,91,016",
+                  "lumpsum_needed_today": "₹8,70,861",
+                  "monthly_saving_required": "₹27,820",
+                  "years_months_left": "3 Years"
+                }
+              ]
+            }
+          ],
+          "score": {
+            "value": 75,
+            "label": "High"
+          },
+          "summary": {
+            "points": [
+              "Total monthly income is ₹90,000, giving this report its main cashflow base.",
+              "Monthly expenses are ₹35,000 and monthly savings are ₹40,000, and remaining funds are ₹15,000.",
+              "Current position is assessed as High.",
+              "1 selected goal(s) are calculated by the Tejas Planning Engine using the applicable goal assumptions.",
+              "Savings ratio is 44.4% and expense ratio is 38.9% of monthly income."
+            ],
+            "title": "Customer Financial Snapshot"
+          }
+        },
+        "message": "Financial plan calculated successfully by Tejas Planning Engine"
+      }
+    },
+    {
+      "name": "zero_income",
+      "request": {
+        "goal_selection_mode": "create_your_own",
+        "full_name": "Sample User",
+        "contact": "9000000001",
+        "email": "sample.user@example.com",
+        "dob": "15/03/1990",
+        "city": "Sample City",
+        "marital_status": "single",
+        "dependents": "0",
+        "children_count": "0",
+        "spouse_income": "0",
+        "risk_appetite": "medium",
+        "investment_experience": "Intermediate",
+        "existing_life_term": "no",
+        "existing_health": "no",
+        "existing_critical": "no",
+        "existing_personal": "no",
+        "existing_life_term_cover": "0",
+        "existing_health_cover": "0",
+        "existing_critical_cover": "0",
+        "existing_personal_cover": "0",
+        "monthly_income": "0",
+        "monthly_expenses": "0",
+        "monthly_savings": "0",
+        "selected_goals_json": [
+          {
+            "key": "vacation",
+            "label": "Vacation",
+            "type": "instant",
+            "timeline": "12 Months",
+            "amount": 100000,
+            "months": 12
+          }
+        ]
+      },
+      "validation_error": "monthly_income must be at least 10000",
+      "engine_error": "FP_VALIDATION_001: monthly income must be greater than zero"
+    },
+    {
+      "name": "zero_savings",
+      "request": {
+        "goal_selection_mode": "create_your_own",
+        "full_name": "Sample User",
+        "contact": "9000000001",
+        "email": "sample.user@example.com",
+        "dob": "15/03/1990",
+        "city": "Sample City",
+        "marital_status": "single",
+        "dependents": "0",
+        "children_count": "0",
+        "spouse_income": "0",
+        "risk_appetite": "medium",
+        "investment_experience": "Intermediate",
+        "existing_life_term": "no",
+        "existing_health": "no",
+        "existing_critical": "no",
+        "existing_personal": "no",
+        "existing_life_term_cover": "0",
+        "existing_health_cover": "0",
+        "existing_critical_cover": "0",
+        "existing_personal_cover": "0",
+        "monthly_income": "60000",
+        "monthly_expenses": "60000",
+        "monthly_savings": "0",
+        "selected_goals_json": [
+          {
+            "key": "vacation",
+            "label": "Vacation Plan",
+            "type": "instant",
+            "timeline": "12 Months",
+            "amount": 100000,
+            "months": 12
+          }
+        ]
+      },
+      "response": {
+        "success": true,
+        "data": {
+          "common_recommendations": [
+            "If current savings are lower than the required SIP, either extend the timeline or increase monthly income/surplus as shown in the feasibility analysis.",
+            "Review all goal values at least once every year and update them for inflation, income changes and family changes.",
+            "Use annual step-up SIP whenever income increases instead of keeping the same contribution for many years.",
+            "If any plan feels heavy on the current budget, you may review the Achievable Timeline, adjust it gradually, and continue the plan comfortably as your monthly surplus improves.",
+            "Control non-essential expenses and redirect the saved amount toward your priority financial goals.",
+            "Keep emergency fund and insurance protection separate from lifestyle purchases and long-term wealth goals."
+          ],
+          "common_recommendations_subtitle": "Action points based on your current financial position and selected goals",
+          "common_recommendations_title": "Tejas Priority Recommendations",
+          "company_contact": {
+            "brand": "Tejas"
+          },
+          "customer": {
+            "age": 36,
+            "city": "Sample City",
+            "contact": "9000000001",
+            "email": "sample.user@example.com",
+            "full_name": "Sample User",
+            "monthly_expenses": "₹60,000",
+            "monthly_income": "₹60,000",
+            "monthly_savings": "₹0",
+            "name": "Sample User"
+          },
+          "database_status": {
+            "id": 0,
+            "saved": false,
+            "report_pdf_url": "",
+            "report_pdf_path": "",
+            "message": "Calculated by Tejas Planning Engine; persistence follows API processing"
+          },
+          "email_status": {
+            "message": "Email delivery is handled after report persistence/PDF generation",
+            "provider": "tejas_mailer",
+            "sent": false
+          },
+          "generated_at": "",
+          "goal_type_engine": true,
+          "insurance_investment": {
+            "asset_allocation": {
+              "Debt": "30%",
+              "Equity": "60%",
+              "Gold / Alternatives": "10%"
+            },
+            "gap_summary": {
+              "Gap Status": "Action Required",
+              "Total Existing Cover": "₹0",
+              "Total Protection Gap": "₹1,20,20,000",
+              "Total Recommended Cover": "₹1,20,20,000",
+              "gap_value": 12020000
+            },
+            "insurance_gap_rows": [
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Life / Term Insurance",
+                "Protection Gap": "₹72,00,000",
+                "Recommended Cover": "₹72,00,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Health Insurance",
+                "Protection Gap": "₹5,00,000",
+                "Recommended Cover": "₹5,00,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Critical Illness Insurance",
+                "Protection Gap": "₹7,20,000",
+                "Recommended Cover": "₹7,20,000"
+              },
+              {
+                "Existing Cover": "₹0",
+                "Gap Status": "Gap Identified",
+                "Insurance Type": "Personal Accident Insurance",
+                "Protection Gap": "₹36,00,000",
+                "Recommended Cover": "₹36,00,000"
+              }
+            ],
+            "interpretation": [
+              "Family definition considered: Self.",
+              "Total members considered for protection planning: 1.",
+              "Total family monthly income considered: ₹60,000.",
+              "Total recommended insurance cover across protection areas: ₹1,20,20,000.",
+              "Total existing insurance cover entered by customer: ₹0.",
+              "Total Tejas identified protection gap: ₹1,20,20,000.",
+              "Monthly surplus considered for investment planning: ₹0.",
+              "Asset allocation is based on selected risk appetite: Medium."
+            ],
+            "investment_rows": [
+              {
+                "Investment Bucket": "Emergency Fund",
+                "Monthly Allocation": "₹0",
+                "Purpose": "Safety and liquidity",
+                "Suggested Product Type": "Liquid fund / Sweep FD"
+              },
+              {
+                "Investment Bucket": "Goal SIP",
+                "Monthly Allocation": "₹0",
+                "Purpose": "Goal funding",
+                "Suggested Product Type": "Diversified SIP portfolio"
+              },
+              {
+                "Investment Bucket": "Long-term Wealth SIP",
+                "Monthly Allocation": "₹0",
+                "Purpose": "Long-term wealth creation",
+                "Suggested Product Type": "60% Equity, 30% Debt, 10% Gold"
+              }
+            ]
+          },
+          "pdf_status": {
+            "saved": false,
+            "report_pdf_url": "",
+            "report_pdf_path": ""
+          },
+          "priority_roadmap": [
+            "Vacation Plan: target 12 Months, required monthly contribution ₹8,366"
+          ],
+          "report_pdf_path": "",
+          "report_pdf_url": "",
+          "reports": [
+            {
+              "type": "instant",
+              "title": "Vacation Plan",
+              "priority": "High",
+              "sub_title": "Vacation Plan",
+              "recommendations": [
+                "Review the goal amount and 6.00% inflation assumption annually.",
+                "Increase monthly surplus or extend the selected timeline.",
+                "Prefer low-volatility/liquid instruments because the goal horizon is short."
+              ],
+              "summary_title": "Goal Summary",
+              "summary": {
+                "goal_name": "Vacation Plan",
+                "goal_type": "Instant Goal",
+                "target_amount": "₹1,00,000",
+                "target_horizon": "12 Months",
+                "timeline": "12 Months"
+              },
+              "assumptions": {
+                "expected_return": "10% p.a.",
+                "inflation_used": "6% p.a.",
+                "planning_style": "Goal based SIP planning"
+              },
+              "feasibility": {
+                "title": "Tejas Planning \u0026 Income Gap Analysis",
+                "ai_advisory_note": "To achieve this goal within the fixed timeline, increase monthly investible surplus by the funding gap amount. This assumes monthly expenses remain unchanged and the additional income/surplus is invested toward this goal.",
+                "achievable_timeline_with_savings": "Not achievable with current savings",
+                "current_monthly_savings": "₹0",
+                "extra_time_required": "No extra time required",
+                "required_monthly_income": "₹68,366",
+                "selected_timeline": "12 Months"
+              },
+              "table": [
+                {
+                  "goal": "Vacation Plan",
+                  "goal_type": "Instant Goal",
+                  "future_corpus_needed": "₹1,06,000",
+                  "lumpsum_needed_today": "₹96,364",
+                  "monthly_saving_required": "₹8,366",
+                  "years_months_left": "12 Months"
+                }
+              ]
+            }
+          ],
+          "score": {
+            "value": 24,
+            "label": "Low"
+          },
+          "summary": {
+            "points": [
+              "Total monthly income is ₹60,000, giving this report its main cashflow base.",
+              "Monthly expenses are ₹60,000 and monthly savings are ₹0, and remaining funds are ₹0.",
+              "Current position is assessed as Low.",
+              "1 selected goal(s) are calculated by the Tejas Planning Engine using the applicable goal assumptions.",
+              "Savings ratio is 0.0% and expense ratio is 100.0% of monthly income."
+            ],
+            "title": "Customer Financial Snapshot"
+          }
+        },
+        "message": "Financial plan calculated successfully by Tejas Planning Engine"
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+# Build output (also holds target/local-reports PDFs)
+target/
+
+# Secrets and local settings: never commit real keys or passwords
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+# Postman environments exported with real values (the collection itself is committed)
+*.postman_environment.json
+
+# Generated reports: they contain customer personal data
+*.pdf
+
+# IDEs (IntelliJ run configurations can hold environment variables)
+.idea/
+.run/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Tools
+__pycache__/
+*.pyc
+.scannerwork/
+
+# OS and logs
+.DS_Store
+Thumbs.db
+*.log

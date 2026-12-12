@@ -1,0 +1,83 @@
+# All environment-specific values come from environment variables.
+server:
+  port: ${APP_PORT:8081}
+  shutdown: graceful
+  max-http-request-header-size: 16KB
+
+spring:
+  application:
+    name: financial-planner
+  lifecycle:
+    timeout-per-shutdown-phase: 30s
+  datasource:
+    url: jdbc:postgresql://${DB_HOST}:${DB_PORT:5432}/${DB_NAME}?sslmode=${DB_SSLMODE:require}
+    username: ${DB_USER}
+    password: ${DB_PASSWORD}
+  jpa:
+    open-in-view: false
+    hibernate:
+      # Hibernate creates missing tables, columns, indexes and constraints from the
+      # entities at startup and never drops anything. It does not change the type of
+      # an existing column: see README "Database schema".
+      ddl-auto: update
+    properties:
+      hibernate:
+        jdbc:
+          time_zone: ${DB_TIMEZONE:Asia/Kolkata}
+
+springdoc:
+  api-docs:
+    path: /tejas-financial-planner/openapi.json
+  swagger-ui:
+    path: /tejas-financial-planner/apidocs
+    doc-expansion: list
+    deep-linking: true
+    persist-authorization: true
+    default-models-expand-depth: -1
+
+logging:
+  level:
+    root: ${LOG_LEVEL:INFO}
+
+# Application settings, bound to TejasProperties and validated at startup.
+# Required values and secrets default to empty so validation rejects them
+# when unset (an unresolved ${VAR} would otherwise bind as literal text).
+tejas:
+  env: ${ENV:development}
+  security:
+    enabled: ${SECURITY_ENABLED:true}
+    api-key: ${API_KEY:}
+    ip-whitelist-enabled: ${IP_WHITELIST_ENABLED:false}
+    ip-whitelist: ${IP_WHITELIST:}
+    report-signing-secret: ${REPORT_SIGNING_SECRET:}
+    report-link-ttl: ${REPORT_LINK_TTL_SECONDS:900}
+  rate-limit:
+    enabled: ${RATE_LIMIT_ENABLED:true}
+    requests-per-minute: ${REPORT_RATE_LIMIT_PER_MINUTE:10}
+    burst: ${REPORT_RATE_LIMIT_BURST:5}
+  network:
+    trusted-proxies: ${TRUSTED_PROXIES:}
+  mail:
+    host: ${TEJAS_SMTP_HOST:}
+    port: ${TEJAS_SMTP_PORT:587}
+    username: ${TEJAS_SMTP_USERNAME:}
+    password: ${TEJAS_SMTP_PASSWORD:}
+    from-email: ${TEJAS_SMTP_FROM_EMAIL:}
+    from-name: ${TEJAS_SMTP_FROM_NAME:Tejas}
+    use-tls: ${TEJAS_SMTP_USE_TLS:true}
+    use-ssl: ${TEJAS_SMTP_USE_SSL:false}
+    # When true, the /report-json background job also emails the PDF.
+    report-email-enabled: ${REPORT_EMAIL_ENABLED:false}
+  brand:
+    logo-path: ${TEJAS_LOGO_PATH:classpath:brand/tejas-logo.png}
+  s3:
+    endpoint: ${S3_ENDPOINT:}
+    region: ${S3_REGION:}
+    access-key: ${S3_ACCESS_KEY:}
+    secret-key: ${S3_SECRET_KEY:}
+    bucket-name: ${S3_BUCKET_NAME:}
+    public-folder: ${S3_PUBLIC_FOLDER:}
+  encryption:
+    active-key-id: ${PII_ENCRYPTION_KEY_ID:}
+    active-key: ${PII_ENCRYPTION_KEY:}
+    previous-keys: ${PII_ENCRYPTION_PREVIOUS_KEYS:}

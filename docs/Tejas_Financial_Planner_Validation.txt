@@ -1,0 +1,455 @@
+Tejas Financial Planner
+Request validation rules and error messages
+Applies to POST /report-json, /report-pdf-direct, /report and (local profile) /local/report-pdf. The request is parsed, normalized, then validated. Checking stops at the first broken rule, and the API returns:
+{"code": "VAL_001", "message": "<one of the messages below>", "success": false}
+
+with HTTP status 400. Rules are listed in the order they are checked. Every message here is tested against the code (PostmanCollectionTest), and the Postman collection has one request per rule (folder "Validation (every rule)").
+Before validation (normalization)
+	•	goal_selection_mode is lower-cased; - and spaces become _; create_your_own_goals, custom and explorer mean create_your_own.
+	•	full_name, contact, dob, city, spouse_dob and child fields are trimmed.
+	•	email, marital_status and risk_appetite are trimmed and lower-cased.
+	•	investment_experience accepts any case; advanced means Advance.
+	•	Goal key and label are trimmed; goal type is trimmed and lower-cased.
+	•	child_name / child_dob are the same as child_1_name / child_1_dob.
+	•	In the short and long flows an empty dependents counts as 0.
+Flows
+The flow decides which family and insurance rules apply.
+goal_selection_mode
+Flow
+Allowed goal types
+instant
+Instant
+instant only; no family or insurance details
+short
+Short term
+short only
+long
+Long term
+long only
+create_your_own
+Explorer
+any mix; dependents required
+
+Fields
+Field
+Type
+Required
+Rule
+goal_selection_mode
+text
+yes
+see Flows
+full_name
+text
+yes
+3-100 characters; letters, spaces, ', ., -
+contact
+text
+yes
+10 digits starting 6-9
+email
+text
+yes
+plain address name@domain (no display name)
+dob
+text
+yes
+DD/MM/YYYY; age 18-100
+city
+text
+yes
+2-100 characters
+marital_status
+text
+not instant
+single or married
+spouse_dob
+text
+married
+DD/MM/YYYY; age 18-100; empty when single
+spouse_income
+number
+married
+0 when single
+dependents
+whole number
+Explorer
+
+children_count
+whole number
+short, long, Explorer
+0 when single
+child_N_name, child_N_dob
+text
+when giving children
+one pair per child, N = 1..children_count
+risk_appetite
+text
+yes
+low, medium, high
+investment_experience
+text
+yes
+Beginner, Intermediate, Advance
+monthly_income
+number
+yes
+at least 10000
+monthly_expenses, monthly_savings
+number
+yes
+together not above income
+existing_life_term, existing_health, existing_critical, existing_personal
+yes/no
+no
+yes, no, true, false, 1, 0 (also y, n)
+existing_*_cover
+number
+no
+above 0 when selected, 0 when not
+*_inflation
+number
+no
+0-20
+*_return
+number
+no
+0-50
+education_1_target_age, marriage_1_target_age
+whole number
+no
+1-100 (0 means not set)
+selected_goals_json
+array (or array as text)
+yes
+at least one goal
+
+Numbers may be sent as JSON numbers or text, are never negative and have at most 2 decimal places. Text fields must be JSON strings.
+Goals
+Each item of selected_goals_json:
+Field
+Type
+Rule
+key
+text
+from the catalog below; unique in the request
+label
+text
+exactly the catalog label
+type
+text
+instant, short or long, matching the catalog
+amount
+number
+above 0
+timeline
+text
+"N Months" (instant) or "N Years"; must match months / years
+months
+whole number
+instant goals only
+years
+whole number
+short and long goals only
+customName
+text
+required for others
+retirement, annualBudget
+true/false
+optional
+
+Key
+Label
+Type
+Timeline
+iphone
+Phone
+instant
+6-12 Months
+playstation
+PlayStation
+instant
+6-12 Months
+bike
+Bike
+instant
+6-12 Months
+tv
+TV
+instant
+6-12 Months
+fridge
+Fridge
+instant
+6-12 Months
+washing_machine
+Washing Machine
+instant
+6-12 Months
+vacation
+Vacation Plan
+instant
+6-12 Months
+others
+Others
+instant
+6-12 Months
+higher_education
+Higher Education
+short
+1-5 Years
+home_purchase
+Home Purchase / Home Upgrade
+short
+1-5 Years
+car_purchase
+Car Purchase
+short
+1-5 Years
+own_marriage
+Own Marriage Planning
+short
+1-5 Years
+retirement
+Retirement Planning
+long
+20-25 Years
+wealth
+Wealth Creation
+long
+20-25 Years
+
+Error messages, in checking order
+1. Request body
+Rule broken
+Message
+Empty body
+Invalid financial planner request payload
+Malformed JSON
+Invalid financial planner request payload
+Body is not an object
+request payload must be a JSON object
+Duplicate field
+duplicate JSON field "full_name" is not allowed
+selected_goals_json missing
+selected_goals_json is required
+Text field sent as number
+full_name must be a string
+child_1_name sent as number
+child_1_name must be a string
+child_dob sent as number
+child_dob must be a string
+child_name and child_1_name together
+use either child_name or child_1_name, not both
+selected_goals_json string is not JSON
+selected_goals_json must be a valid stringified JSON array: invalid JSON
+selected_goals_json is an object
+selected_goals_json must be a JSON array or stringified JSON array: expected an array of goal objects
+Goal is not an object
+selected_goals_json must be a JSON array or stringified JSON array: each goal must be a JSON object
+Goal amount is text
+selected_goals_json must be a JSON array or stringified JSON array: amount must be a number
+Goal key is a number
+selected_goals_json must be a JSON array or stringified JSON array: key must be a string
+Goal retirement flag is text
+selected_goals_json must be a JSON array or stringified JSON array: retirement must be true or false
+Goal years is not a number
+selected_goals_json must be a JSON array or stringified JSON array: years must be a whole number or an empty string
+
+2. Goal selection mode
+Rule broken
+Message
+No goals
+selected_goals_json must contain at least one goal
+Mode missing
+goal_selection_mode is required and must be one of: instant, short, long, create_your_own
+Mode not supported
+goal_selection_mode 'yearly' is invalid; supported values are: instant, short, long, create_your_own
+Goal type does not match mode
+selected_goals_json[0].type 'short' is not allowed when goal_selection_mode is 'long'; only 'long' goals are allowed. Use goal_selection_mode 'create_your_own' to select multiple goal types
+
+3. Customer details
+Rule broken
+Message
+full_name too short
+full_name must be between 3 and 100 characters
+full_name too long
+full_name must be between 3 and 100 characters
+full_name has digits
+full_name may contain only letters, spaces, apostrophes, dots, and hyphens
+contact not a mobile number
+contact must be valid 10 digit Indian mobile number
+contact wrong length
+contact must be valid 10 digit Indian mobile number
+email invalid
+email must be valid
+email with display name
+email must be valid
+dob wrong format
+dob must be in DD/MM/YYYY format
+dob in the future
+dob year must be between 1900 and current year and cannot be future date
+Customer under 18
+customer age calculated from dob must be between 18 and 100 years
+city empty
+city is required
+city too short
+city must be between 2 and 100 characters
+
+4. Family fields by flow
+Rule broken
+Message
+Instant flow with family details
+Family details are not applicable for instant goals. marital_status and child details must be empty; spouse_dob, spouse_income, children_count, and dependents must be empty or 0
+Explorer flow without dependents
+dependents is required when selected goals contain multiple goal types (Explorer flow)
+Long flow without children_count
+children_count is required for short-term, long-term, and Explorer flows; 0 is allowed
+dependents not a whole number
+dependents must be a whole number
+
+5. Profile choices
+Rule broken
+Message
+marital_status invalid
+marital_status must be single or married
+risk_appetite invalid
+risk_appetite must be one of: low, medium, high
+investment_experience invalid
+investment_experience must be one of: Beginner, Intermediate, Advance
+
+6. Numbers and cash flow
+Rule broken
+Message
+monthly_savings missing
+monthly_income, monthly_expenses, and monthly_savings are required
+More than 2 decimals
+monthly_income can have maximum 2 decimal places
+Not numeric
+monthly_expenses must be numeric
+Negative number
+spouse_income cannot be negative
+children_count with decimals
+children_count must be a whole number
+Income below 10000
+monthly_income must be at least 10000
+Expenses above income
+monthly_expenses cannot be greater than monthly_income
+Savings above income
+monthly_savings cannot be greater than monthly_income
+Expenses plus savings above income
+monthly_expenses plus monthly_savings cannot be greater than monthly_income
+Inflation above 20
+retirement_inflation must be between 0 and 20
+Return above 50
+wealth_sip_return must be between 0 and 50
+Target age above 100
+education_1_target_age must be between 1 and 100
+
+7. Spouse details
+Rule broken
+Message
+Single with spouse_dob
+spouse_dob must be empty when marital_status is single
+Single with spouse_income
+spouse_income must be 0 when marital_status is single
+Single with children
+children_count must be 0 when marital_status is single
+Married without spouse_dob
+spouse_dob is required when marital_status is married
+Married without spouse_income
+spouse_income is required when marital_status is married
+spouse_dob wrong format
+spouse_dob must be in DD/MM/YYYY format
+spouse_dob in the future
+spouse_dob year must be between 1900 and current year and cannot be a future date
+Spouse under 18
+spouse age calculated from spouse_dob must be between 18 and 100 years
+
+8. Children
+Rule broken
+Message
+Child details with children_count 0
+child details cannot be provided when children_count is 0
+Fewer children than children_count
+children_count is 2 but 1 child detail(s) were provided; provide exactly one name and DOB for each child
+Child index above children_count
+child_3 details cannot be provided when children_count is 1
+Child name without DOB
+child_1_name and child_1_dob are both required when children_count is 1
+Child name invalid
+child_1_name must be a valid name up to 100 characters
+Child DOB wrong format
+child_1_dob must be in DD/MM/YYYY format
+Child DOB in the future
+child_1_dob cannot be a future date
+Child older than 25
+child age calculated from child_1_dob must be between 0 and 25 years
+Customer not 18 years older than child
+child_1_dob is invalid; customer age must be at least 18 years greater than child age
+Spouse not 18 years older than child
+child_1_dob is invalid; spouse age must be at least 18 years greater than child age
+
+9. Existing insurance
+Rule broken
+Message
+Selection not yes/no
+existing_life_term must be one of: yes, no, true, false, 1, 0
+Selected but cover is 0
+existing_health_cover must be greater than 0 when existing_health is selected
+Not selected but cover given
+existing_critical_cover must be 0 when existing_critical is not selected
+Cover given without selection
+existing_personal is required when existing_personal_cover is greater than 0
+Cover not numeric
+existing_life_term_cover must be numeric
+Instant flow with insurance
+insurance details are not applicable for instant goals; insurance selections must be no/false/0 and cover amounts must be 0
+
+10. Goals
+Rule broken
+Message
+Goal type missing
+selected_goals_json[0].type is required
+Goal type invalid
+selected_goals_json[0].type 'medium' is invalid; supported types are: instant, short, long
+Goal key missing
+selected_goals_json[0].key is required for type 'long'
+Goal key unknown
+selected_goals_json[0].key 'yacht' is invalid for type 'long'; supported long goal keys are: retirement, wealth
+Goal key belongs to another type
+selected_goals_json[0].key 'car_purchase' is invalid for type 'long'; the goal 'car_purchase' belongs to type 'short'. Select type 'short'. Supported long goal keys are: retirement, wealth
+Same goal twice
+selected_goals_json[1].key 'retirement' must be unique
+Goal label missing
+selected_goals_json[0].label is required for long goal key 'retirement'
+Goal label wrong
+selected_goals_json[0].label 'Retire' is invalid for long goal key 'retirement'; expected label is 'Retirement Planning'
+Goal amount 0
+selected_goals_json[0].amount must be greater than 0
+Timeline missing
+selected_goals_json[0].timeline is required for long goal key 'retirement'
+Timeline not in years
+selected_goals_json[0].timeline must be in year format, for example '20 Years', for long goal key 'retirement'
+Timeline in months for a long goal
+selected_goals_json[0].timeline must use Years for long goal key 'retirement'
+Timeline outside range
+selected_goals_json[0].timeline must be between 20 and 25 Years for long goal key 'retirement'
+Timeline does not match years
+selected_goals_json[0].timeline '25 Years' does not match years=20 for long goal key 'retirement'
+Months on a long goal
+selected_goals_json[0].months must not be provided for long goal key 'retirement'
+Instant timeline in years
+selected_goals_json[0].timeline must use Months for instant goal key 'iphone'
+Instant timeline not in months
+selected_goals_json[0].timeline must be in month format, for example '12 Months', for instant goal key 'iphone'
+Instant timeline outside range
+selected_goals_json[0].timeline must be between 6 and 12 Months for instant goal key 'iphone'
+Instant timeline does not match months
+selected_goals_json[0].timeline '12 Months' does not match months=6 for instant goal key 'iphone'
+Years on an instant goal
+selected_goals_json[0].years must not be provided for instant goal key 'iphone'
+Others without customName
+selected_goals_json[0].customName is required for instant goal key 'others'
+
+Values such as the field name, index, key and limits in a message change with the request. Ages are worked out from the server's current date.

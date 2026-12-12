@@ -1,0 +1,738 @@
+{
+  "api_version": "tejas-json-v1",
+  "data": {
+    "common_recommendations": [
+      "If current savings are lower than the required SIP, either extend the timeline or increase monthly income/surplus as shown in the feasibility analysis.",
+      "Review all goal values at least once every year and update them for inflation, income changes and family changes.",
+      "Use annual step-up SIP whenever income increases instead of keeping the same contribution for many years.",
+      "If any plan feels heavy on the current budget, you may review the Achievable Timeline, adjust it gradually, and continue the plan comfortably as your monthly surplus improves.",
+      "Control non-essential expenses and redirect the saved amount toward your priority financial goals.",
+      "Keep emergency fund and insurance protection separate from lifestyle purchases and long-term wealth goals."
+    ],
+    "common_recommendations_subtitle": "Action points based on your current financial position and selected goals",
+    "common_recommendations_title": "Tejas Priority Recommendations",
+    "company_contact": {
+      "brand": "Tejas"
+    },
+    "customer": {
+      "age": 27,
+      "city": "Sample City",
+      "contact": "9000000001",
+      "email": "sample.user@example.com",
+      "full_name": "Sample User",
+      "monthly_expenses": "₹35,000",
+      "monthly_income": "₹1,00,000",
+      "monthly_savings": "₹55,000",
+      "name": "Sample User"
+    },
+    "generated_at": "2026-12-12T06:30:00Z",
+    "goal_type_engine": true,
+    "insurance_investment": {
+      "asset_allocation": {
+        "Debt": "30%",
+        "Equity": "60%",
+        "Gold / Alternatives": "10%"
+      },
+      "gap_summary": {
+        "Gap Status": "Action Required",
+        "Total Existing Cover": "₹1,02,80,000",
+        "Total Protection Gap": "₹95,20,000",
+        "Total Recommended Cover": "₹1,98,00,000",
+        "gap_value": 9520000
+      },
+      "insurance_gap_rows": [
+        {
+          "Existing Cover": "₹1,00,00,000",
+          "Gap Status": "Gap Identified",
+          "Insurance Type": "Life / Term Insurance",
+          "Protection Gap": "₹20,00,000",
+          "Recommended Cover": "₹1,20,00,000"
+        },
+        {
+          "Existing Cover": "₹1,00,000",
+          "Gap Status": "Gap Identified",
+          "Insurance Type": "Health Insurance",
+          "Protection Gap": "₹5,00,000",
+          "Recommended Cover": "₹6,00,000"
+        },
+        {
+          "Existing Cover": "₹1,00,000",
+          "Gap Status": "Gap Identified",
+          "Insurance Type": "Critical Illness Insurance",
+          "Protection Gap": "₹11,00,000",
+          "Recommended Cover": "₹12,00,000"
+        },
+        {
+          "Existing Cover": "₹80,000",
+          "Gap Status": "Gap Identified",
+          "Insurance Type": "Personal Accident Insurance",
+          "Protection Gap": "₹59,20,000",
+          "Recommended Cover": "₹60,00,000"
+        }
+      ],
+      "interpretation": [
+        "Family definition considered: Self + Spouse + 1 Child/Children.",
+        "Total members considered for protection planning: 3.",
+        "Total family monthly income considered: ₹1,00,000.",
+        "Total recommended insurance cover across protection areas: ₹1,98,00,000.",
+        "Total existing insurance cover entered by customer: ₹1,02,80,000.",
+        "Total Tejas identified protection gap: ₹95,20,000.",
+        "Monthly surplus considered for investment planning: ₹65,000.",
+        "Asset allocation is based on selected risk appetite: Medium.",
+        "Spouse age considered: 25 years.",
+        "Spouse monthly income considered: ₹0."
+      ],
+      "investment_rows": [
+        {
+          "Investment Bucket": "Emergency Fund",
+          "Monthly Allocation": "₹13,000",
+          "Purpose": "Safety and liquidity",
+          "Suggested Product Type": "Liquid fund / Sweep FD"
+        },
+        {
+          "Investment Bucket": "Goal SIP",
+          "Monthly Allocation": "₹32,500",
+          "Purpose": "Goal funding",
+          "Suggested Product Type": "Diversified SIP portfolio"
+        },
+        {
+          "Investment Bucket": "Long-term Wealth SIP",
+          "Monthly Allocation": "₹19,500",
+          "Purpose": "Long-term wealth creation",
+          "Suggested Product Type": "60% Equity, 30% Debt, 10% Gold"
+        }
+      ]
+    },
+    "priority_roadmap": [
+      "Phone: target 12 Months, required monthly contribution ₹7,529",
+      "PlayStation: target 10 Months, required monthly contribution ₹6,016",
+      "Bike: target 12 Months, required monthly contribution ₹12,549",
+      "TV: target 8 Months, required monthly contribution ₹7,510",
+      "Fridge: target 8 Months, required monthly contribution ₹5,632",
+      "Washing Machine: target 8 Months, required monthly contribution ₹4,381",
+      "Vacation Plan: target 12 Months, required monthly contribution ₹12,549",
+      "Home Appliances: target 12 Months, required monthly contribution ₹8,366",
+      "Higher Education: target 3 Years, required monthly contribution ₹13,910",
+      "Home Purchase / Home Upgrade: target 5 Years, required monthly contribution ₹41,691",
+      "Car Purchase: target 3 Years, required monthly contribution ₹27,820",
+      "Own Marriage Planning: target 5 Years, required monthly contribution ₹25,014",
+      "Retirement Planning: target 25 Years, required monthly contribution ₹45,234",
+      "Wealth Creation: target 20 Years, required monthly contribution ₹32,099"
+    ],
+    "reports": [
+      {
+        "assumptions": {
+          "Expected Return": "10% p.a.",
+          "Inflation Used": "6% p.a.",
+          "Planning Style": "Goal based SIP planning"
+        },
+        "feasibility": {
+          "Tejas Advisory Note": "Congratulations! Your current monthly savings are sufficient to achieve this goal within the selected timeline. Maintain your current savings plan to stay on track toward your goal.",
+          "Achievable Timeline With Current Savings": "1 Year",
+          "Current Monthly Savings": "₹55,000",
+          "Extra Time Required": "No extra time required",
+          "Required Monthly Income To Keep Same Timeline": "₹42,529",
+          "Selected Timeline": "12 Months",
+          "title": "Tejas Planning & Income Gap Analysis"
+        },
+        "priority": "High",
+        "recommendations": [
+          "Review the goal amount and 6.00% inflation assumption annually.",
+          "Maintain the required contribution and review progress at least annually.",
+          "Prefer low-volatility/liquid instruments because the goal horizon is short."
+        ],
+        "sub_title": "Phone",
+        "summary": {
+          "Goal Name": "Phone",
+          "Goal Type": "Instant Goal",
+          "Target Amount / Today's Cost": "₹90,000",
+          "Target Horizon": "12 Months",
+          "Timeline": "12 Months"
+        },
+        "summary_title": "Goal Summary",
+        "table": [
+          {
+            "Future Corpus Needed": "₹95,400",
+            "Goal": "Phone",
+            "Goal Type": "Instant Goal",
+            "Lumpsum Needed Today": "₹86,727",
+            "Monthly Saving / SIP Required": "₹7,529",
+            "Years / Months Left": "12 Months"
+          }
+        ],
+        "title": "Phone",
+        "type": "instant"
+      },
+      {
+        "assumptions": {
+          "Expected Return": "10% p.a.",
+          "Inflation Used": "6% p.a.",
+          "Planning Style": "Goal based SIP planning"
+        },
+        "feasibility": {
+          "Tejas Advisory Note": "Congratulations! Your current monthly savings are sufficient to achieve this goal within the selected timeline. Maintain your current savings plan to stay on track toward your goal.",
+          "Achievable Timeline With Current Savings": "10 Months",
+          "Current Monthly Savings": "₹55,000",
+          "Extra Time Required": "No extra time required",
+          "Required Monthly Income To Keep Same Timeline": "₹41,016",
+          "Selected Timeline": "10 Months",
+          "title": "Tejas Planning & Income Gap Analysis"
+        },
+        "priority": "Medium",
+        "recommendations": [
+          "Review the goal amount and 6.00% inflation assumption annually.",
+          "Maintain the required contribution and review progress at least annually.",
+          "Prefer low-volatility/liquid instruments because the goal horizon is short."
+        ],
+        "sub_title": "PlayStation",
+        "summary": {
+          "Goal Name": "PlayStation",
+          "Goal Type": "Instant Goal",
+          "Target Amount / Today's Cost": "₹60,000",
+          "Target Horizon": "10 Months",
+          "Timeline": "10 Months"
+        },
+        "summary_title": "Goal Summary",
+        "table": [
+          {
+            "Future Corpus Needed": "₹62,985",
+            "Goal": "PlayStation",
+            "Goal Type": "Instant Goal",
+            "Lumpsum Needed Today": "₹58,176",
+            "Monthly Saving / SIP Required": "₹6,016",
+            "Years / Months Left": "10 Months"
+          }
+        ],
+        "title": "PlayStation",
+        "type": "instant"
+      },
+      {
+        "assumptions": {
+          "Expected Return": "10% p.a.",
+          "Inflation Used": "6% p.a.",
+          "Planning Style": "Goal based SIP planning"
+        },
+        "feasibility": {
+          "Tejas Advisory Note": "Congratulations! Your current monthly savings are sufficient to achieve this goal within the selected timeline. Maintain your current savings plan to stay on track toward your goal.",
+          "Achievable Timeline With Current Savings": "1 Year",
+          "Current Monthly Savings": "₹55,000",
+          "Extra Time Required": "No extra time required",
+          "Required Monthly Income To Keep Same Timeline": "₹47,549",
+          "Selected Timeline": "12 Months",
+          "title": "Tejas Planning & Income Gap Analysis"
+        },
+        "priority": "Medium",
+        "recommendations": [
+          "Review the goal amount and 6.00% inflation assumption annually.",
+          "Maintain the required contribution and review progress at least annually.",
+          "Prefer low-volatility/liquid instruments because the goal horizon is short."
+        ],
+        "sub_title": "Bike",
+        "summary": {
+          "Goal Name": "Bike",
+          "Goal Type": "Instant Goal",
+          "Target Amount / Today's Cost": "₹1,50,000",
+          "Target Horizon": "12 Months",
+          "Timeline": "12 Months"
+        },
+        "summary_title": "Goal Summary",
+        "table": [
+          {
+            "Future Corpus Needed": "₹1,59,000",
+            "Goal": "Bike",
+            "Goal Type": "Instant Goal",
+            "Lumpsum Needed Today": "₹1,44,545",
+            "Monthly Saving / SIP Required": "₹12,549",
+            "Years / Months Left": "12 Months"
+          }
+        ],
+        "title": "Bike",
+        "type": "instant"
+      },
+      {
+        "assumptions": {
+          "Expected Return": "10% p.a.",
+          "Inflation Used": "6% p.a.",
+          "Planning Style": "Goal based SIP planning"
+        },
+        "feasibility": {
+          "Tejas Advisory Note": "Congratulations! Your current monthly savings are sufficient to achieve this goal within the selected timeline. Maintain your current savings plan to stay on track toward your goal.",
+          "Achievable Timeline With Current Savings": "8 Months",
+          "Current Monthly Savings": "₹55,000",
+          "Extra Time Required": "No extra time required",
+          "Required Monthly Income To Keep Same Timeline": "₹42,510",
+          "Selected Timeline": "8 Months",
+          "title": "Tejas Planning & Income Gap Analysis"
+        },
+        "priority": "Normal",
+        "recommendations": [
+          "Review the goal amount and 6.00% inflation assumption annually.",
+          "Maintain the required contribution and review progress at least annually.",
+          "Prefer low-volatility/liquid instruments because the goal horizon is short."
+        ],
+        "sub_title": "TV",
+        "summary": {
+          "Goal Name": "TV",
+          "Goal Type": "Instant Goal",
+          "Target Amount / Today's Cost": "₹60,000",
+          "Target Horizon": "8 Months",
+          "Timeline": "8 Months"
+        },
+        "summary_title": "Goal Summary",
+        "table": [
+          {
+            "Future Corpus Needed": "₹62,377",
+            "Goal": "TV",
+            "Goal Type": "Instant Goal",
+            "Lumpsum Needed Today": "₹58,536",
+            "Monthly Saving / SIP Required": "₹7,510",
+            "Years / Months Left": "8 Months"
+          }
+        ],
+        "title": "TV",
+        "type": "instant"
+      },
+      {
+        "assumptions": {
+          "Expected Return": "10% p.a.",
+          "Inflation Used": "6% p.a.",
+          "Planning Style": "Goal based SIP planning"
+        },
+        "feasibility": {
+          "Tejas Advisory Note": "Congratulations! Your current monthly savings are sufficient to achieve this goal within the selected timeline. Maintain your current savings plan to stay on track toward your goal.",
+          "Achievable Timeline With Current Savings": "8 Months",
+          "Current Monthly Savings": "₹55,000",
+          "Extra Time Required": "No extra time required",
+          "Required Monthly Income To Keep Same Timeline": "₹40,632",
+          "Selected Timeline": "8 Months",
+          "title": "Tejas Planning & Income Gap Analysis"
+        },
+        "priority": "Normal",
+        "recommendations": [
+          "Review the goal amount and 6.00% inflation assumption annually.",
+          "Maintain the required contribution and review progress at least annually.",
+          "Prefer low-volatility/liquid instruments because the goal horizon is short."
+        ],
+        "sub_title": "Fridge",
+        "summary": {
+          "Goal Name": "Fridge",
+          "Goal Type": "Instant Goal",
+          "Target Amount / Today's Cost": "₹45,000",
+          "Target Horizon": "8 Months",
+          "Timeline": "8 Months"
+        },
+        "summary_title": "Goal Summary",
+        "table": [
+          {
+            "Future Corpus Needed": "₹46,782",
+            "Goal": "Fridge",
+            "Goal Type": "Instant Goal",
+            "Lumpsum Needed Today": "₹43,902",
+            "Monthly Saving / SIP Required": "₹5,632",
+            "Years / Months Left": "8 Months"
+          }
+        ],
+        "title": "Fridge",
+        "type": "instant"
+      },
+      {
+        "assumptions": {
+          "Expected Return": "10% p.a.",
+          "Inflation Used": "6% p.a.",
+          "Planning Style": "Goal based SIP planning"
+        },
+        "feasibility": {
+          "Tejas Advisory Note": "Congratulations! Your current monthly savings are sufficient to achieve this goal within the selected timeline. Maintain your current savings plan to stay on track toward your goal.",
+          "Achievable Timeline With Current Savings": "8 Months",
+          "Current Monthly Savings": "₹55,000",
+          "Extra Time Required": "No extra time required",
+          "Required Monthly Income To Keep Same Timeline": "₹39,381",
+          "Selected Timeline": "8 Months",
+          "title": "Tejas Planning & Income Gap Analysis"
+        },
+        "priority": "Normal",
+        "recommendations": [
+          "Review the goal amount and 6.00% inflation assumption annually.",
+          "Maintain the required contribution and review progress at least annually.",
+          "Prefer low-volatility/liquid instruments because the goal horizon is short."
+        ],
+        "sub_title": "Washing Machine",
+        "summary": {
+          "Goal Name": "Washing Machine",
+          "Goal Type": "Instant Goal",
+          "Target Amount / Today's Cost": "₹35,000",
+          "Target Horizon": "8 Months",
+          "Timeline": "8 Months"
+        },
+        "summary_title": "Goal Summary",
+        "table": [
+          {
+            "Future Corpus Needed": "₹36,386",
+            "Goal": "Washing Machine",
+            "Goal Type": "Instant Goal",
+            "Lumpsum Needed Today": "₹34,146",
+            "Monthly Saving / SIP Required": "₹4,381",
+            "Years / Months Left": "8 Months"
+          }
+        ],
+        "title": "Washing Machine",
+        "type": "instant"
+      },
+      {
+        "assumptions": {
+          "Expected Return": "10% p.a.",
+          "Inflation Used": "6% p.a.",
+          "Planning Style": "Goal based SIP planning"
+        },
+        "feasibility": {
+          "Tejas Advisory Note": "Congratulations! Your current monthly savings are sufficient to achieve this goal within the selected timeline. Maintain your current savings plan to stay on track toward your goal.",
+          "Achievable Timeline With Current Savings": "1 Year",
+          "Current Monthly Savings": "₹55,000",
+          "Extra Time Required": "No extra time required",
+          "Required Monthly Income To Keep Same Timeline": "₹47,549",
+          "Selected Timeline": "12 Months",
+          "title": "Tejas Planning & Income Gap Analysis"
+        },
+        "priority": "Normal",
+        "recommendations": [
+          "Review the goal amount and 6.00% inflation assumption annually.",
+          "Maintain the required contribution and review progress at least annually.",
+          "Prefer low-volatility/liquid instruments because the goal horizon is short."
+        ],
+        "sub_title": "Vacation Plan",
+        "summary": {
+          "Goal Name": "Vacation Plan",
+          "Goal Type": "Instant Goal",
+          "Target Amount / Today's Cost": "₹1,50,000",
+          "Target Horizon": "12 Months",
+          "Timeline": "12 Months"
+        },
+        "summary_title": "Goal Summary",
+        "table": [
+          {
+            "Future Corpus Needed": "₹1,59,000",
+            "Goal": "Vacation Plan",
+            "Goal Type": "Instant Goal",
+            "Lumpsum Needed Today": "₹1,44,545",
+            "Monthly Saving / SIP Required": "₹12,549",
+            "Years / Months Left": "12 Months"
+          }
+        ],
+        "title": "Vacation Plan",
+        "type": "instant"
+      },
+      {
+        "assumptions": {
+          "Expected Return": "10% p.a.",
+          "Inflation Used": "6% p.a.",
+          "Planning Style": "Goal based SIP planning"
+        },
+        "feasibility": {
+          "Tejas Advisory Note": "Congratulations! Your current monthly savings are sufficient to achieve this goal within the selected timeline. Maintain your current savings plan to stay on track toward your goal.",
+          "Achievable Timeline With Current Savings": "1 Year",
+          "Current Monthly Savings": "₹55,000",
+          "Extra Time Required": "No extra time required",
+          "Required Monthly Income To Keep Same Timeline": "₹43,366",
+          "Selected Timeline": "12 Months",
+          "title": "Tejas Planning & Income Gap Analysis"
+        },
+        "priority": "Normal",
+        "recommendations": [
+          "Review the goal amount and 6.00% inflation assumption annually.",
+          "Maintain the required contribution and review progress at least annually.",
+          "Prefer low-volatility/liquid instruments because the goal horizon is short."
+        ],
+        "sub_title": "Home Appliances",
+        "summary": {
+          "Goal Name": "Home Appliances",
+          "Goal Type": "Instant Goal",
+          "Target Amount / Today's Cost": "₹1,00,000",
+          "Target Horizon": "12 Months",
+          "Timeline": "12 Months"
+        },
+        "summary_title": "Goal Summary",
+        "table": [
+          {
+            "Future Corpus Needed": "₹1,06,000",
+            "Goal": "Home Appliances",
+            "Goal Type": "Instant Goal",
+            "Lumpsum Needed Today": "₹96,364",
+            "Monthly Saving / SIP Required": "₹8,366",
+            "Years / Months Left": "12 Months"
+          }
+        ],
+        "title": "Home Appliances",
+        "type": "instant"
+      },
+      {
+        "assumptions": {
+          "Expected Return": "11% p.a.",
+          "Inflation Used": "6% p.a.",
+          "Planning Style": "Goal based SIP planning"
+        },
+        "feasibility": {
+          "Tejas Advisory Note": "Congratulations! Your current monthly savings are sufficient to achieve this goal within the selected timeline. Maintain your current savings plan to stay on track toward your goal.",
+          "Achievable Timeline With Current Savings": "3 Years",
+          "Current Monthly Savings": "₹55,000",
+          "Extra Time Required": "No extra time required",
+          "Required Monthly Income To Keep Same Timeline": "₹48,910",
+          "Selected Timeline": "3 Years",
+          "title": "Tejas Planning & Income Gap Analysis"
+        },
+        "priority": "Normal",
+        "recommendations": [
+          "Review the goal amount and 6.00% inflation assumption annually.",
+          "Maintain the required contribution and review progress at least annually."
+        ],
+        "sub_title": "Higher Education",
+        "summary": {
+          "Goal Name": "Higher Education",
+          "Goal Type": "Short-Term Goal",
+          "Target Amount / Today's Cost": "₹5,00,000",
+          "Target Horizon": "3 Years",
+          "Timeline": "3 Years"
+        },
+        "summary_title": "Goal Summary",
+        "table": [
+          {
+            "Future Corpus Needed": "₹5,95,508",
+            "Goal": "Higher Education",
+            "Goal Type": "Short-Term Goal",
+            "Lumpsum Needed Today": "₹4,35,430",
+            "Monthly Saving / SIP Required": "₹13,910",
+            "Years / Months Left": "3 Years"
+          }
+        ],
+        "title": "Higher Education",
+        "type": "short"
+      },
+      {
+        "assumptions": {
+          "Expected Return": "11% p.a.",
+          "Inflation Used": "6% p.a.",
+          "Planning Style": "Goal based SIP planning"
+        },
+        "feasibility": {
+          "Tejas Advisory Note": "Congratulations! Your current monthly savings are sufficient to achieve this goal within the selected timeline. Maintain your current savings plan to stay on track toward your goal.",
+          "Achievable Timeline With Current Savings": "5 Years",
+          "Current Monthly Savings": "₹55,000",
+          "Extra Time Required": "No extra time required",
+          "Required Monthly Income To Keep Same Timeline": "₹76,691",
+          "Selected Timeline": "5 Years",
+          "title": "Tejas Planning & Income Gap Analysis"
+        },
+        "priority": "Normal",
+        "recommendations": [
+          "Review the goal amount and 6.00% inflation assumption annually.",
+          "Maintain the required contribution and review progress at least annually."
+        ],
+        "sub_title": "Home Purchase / Home Upgrade",
+        "summary": {
+          "Goal Name": "Home Purchase / Home Upgrade",
+          "Goal Type": "Short-Term Goal",
+          "Target Amount / Today's Cost": "₹25,00,000",
+          "Target Horizon": "5 Years",
+          "Timeline": "5 Years"
+        },
+        "summary_title": "Goal Summary",
+        "table": [
+          {
+            "Future Corpus Needed": "₹33,45,564",
+            "Goal": "Home Purchase / Home Upgrade",
+            "Goal Type": "Short-Term Goal",
+            "Lumpsum Needed Today": "₹19,85,429",
+            "Monthly Saving / SIP Required": "₹41,691",
+            "Years / Months Left": "5 Years"
+          }
+        ],
+        "title": "Home Purchase / Home Upgrade",
+        "type": "short"
+      },
+      {
+        "assumptions": {
+          "Expected Return": "11% p.a.",
+          "Inflation Used": "6% p.a.",
+          "Planning Style": "Goal based SIP planning"
+        },
+        "feasibility": {
+          "Tejas Advisory Note": "Congratulations! Your current monthly savings are sufficient to achieve this goal within the selected timeline. Maintain your current savings plan to stay on track toward your goal.",
+          "Achievable Timeline With Current Savings": "3 Years",
+          "Current Monthly Savings": "₹55,000",
+          "Extra Time Required": "No extra time required",
+          "Required Monthly Income To Keep Same Timeline": "₹62,820",
+          "Selected Timeline": "3 Years",
+          "title": "Tejas Planning & Income Gap Analysis"
+        },
+        "priority": "Normal",
+        "recommendations": [
+          "Review the goal amount and 6.00% inflation assumption annually.",
+          "Maintain the required contribution and review progress at least annually."
+        ],
+        "sub_title": "Car Purchase",
+        "summary": {
+          "Goal Name": "Car Purchase",
+          "Goal Type": "Short-Term Goal",
+          "Target Amount / Today's Cost": "₹10,00,000",
+          "Target Horizon": "3 Years",
+          "Timeline": "3 Years"
+        },
+        "summary_title": "Goal Summary",
+        "table": [
+          {
+            "Future Corpus Needed": "₹11,91,016",
+            "Goal": "Car Purchase",
+            "Goal Type": "Short-Term Goal",
+            "Lumpsum Needed Today": "₹8,70,861",
+            "Monthly Saving / SIP Required": "₹27,820",
+            "Years / Months Left": "3 Years"
+          }
+        ],
+        "title": "Car Purchase",
+        "type": "short"
+      },
+      {
+        "assumptions": {
+          "Expected Return": "11% p.a.",
+          "Inflation Used": "6% p.a.",
+          "Planning Style": "Goal based SIP planning"
+        },
+        "feasibility": {
+          "Tejas Advisory Note": "Congratulations! Your current monthly savings are sufficient to achieve this goal within the selected timeline. Maintain your current savings plan to stay on track toward your goal.",
+          "Achievable Timeline With Current Savings": "5 Years",
+          "Current Monthly Savings": "₹55,000",
+          "Extra Time Required": "No extra time required",
+          "Required Monthly Income To Keep Same Timeline": "₹60,014",
+          "Selected Timeline": "5 Years",
+          "title": "Tejas Planning & Income Gap Analysis"
+        },
+        "priority": "Normal",
+        "recommendations": [
+          "Review the goal amount and 6.00% inflation assumption annually.",
+          "Maintain the required contribution and review progress at least annually."
+        ],
+        "sub_title": "Own Marriage Planning",
+        "summary": {
+          "Goal Name": "Own Marriage Planning",
+          "Goal Type": "Short-Term Goal",
+          "Target Amount / Today's Cost": "₹15,00,000",
+          "Target Horizon": "5 Years",
+          "Timeline": "5 Years"
+        },
+        "summary_title": "Goal Summary",
+        "table": [
+          {
+            "Future Corpus Needed": "₹20,07,338",
+            "Goal": "Own Marriage Planning",
+            "Goal Type": "Short-Term Goal",
+            "Lumpsum Needed Today": "₹11,91,258",
+            "Monthly Saving / SIP Required": "₹25,014",
+            "Years / Months Left": "5 Years"
+          }
+        ],
+        "title": "Own Marriage Planning",
+        "type": "short"
+      },
+      {
+        "assumptions": {
+          "Expected Return": "12% p.a.",
+          "Inflation Used": "6% p.a.",
+          "Planning Style": "Goal based SIP planning"
+        },
+        "feasibility": {
+          "Tejas Advisory Note": "Congratulations! Your current monthly savings are sufficient to achieve this goal within the selected timeline. Maintain your current savings plan to stay on track toward your goal.",
+          "Achievable Timeline With Current Savings": "25 Years",
+          "Current Monthly Savings": "₹55,000",
+          "Extra Time Required": "No extra time required",
+          "Required Monthly Income To Keep Same Timeline": "₹80,234",
+          "Selected Timeline": "25 Years",
+          "title": "Tejas Planning & Income Gap Analysis"
+        },
+        "priority": "Normal",
+        "recommendations": [
+          "Review the goal amount and 6.00% inflation assumption annually.",
+          "Maintain the required contribution and review progress at least annually."
+        ],
+        "sub_title": "Retirement Planning",
+        "summary": {
+          "Goal Name": "Retirement Planning",
+          "Goal Type": "Long-Term Goal",
+          "Target Amount / Today's Cost": "₹2,00,00,000",
+          "Target Horizon": "25 Years",
+          "Timeline": "25 Years"
+        },
+        "summary_title": "Goal Summary",
+        "table": [
+          {
+            "Future Corpus Needed": "₹8,58,37,414",
+            "Goal": "Retirement Planning",
+            "Goal Type": "Long-Term Goal",
+            "Lumpsum Needed Today": "₹50,49,241",
+            "Monthly Saving / SIP Required": "₹45,234",
+            "Years / Months Left": "25 Years"
+          }
+        ],
+        "title": "Retirement Planning",
+        "type": "long"
+      },
+      {
+        "assumptions": {
+          "Expected Return": "12% p.a.",
+          "Inflation Used": "6% p.a.",
+          "Planning Style": "Goal based SIP planning"
+        },
+        "feasibility": {
+          "Tejas Advisory Note": "Congratulations! Your current monthly savings are sufficient to achieve this goal within the selected timeline. Maintain your current savings plan to stay on track toward your goal.",
+          "Achievable Timeline With Current Savings": "20 Years",
+          "Current Monthly Savings": "₹55,000",
+          "Extra Time Required": "No extra time required",
+          "Required Monthly Income To Keep Same Timeline": "₹67,099",
+          "Selected Timeline": "20 Years",
+          "title": "Tejas Planning & Income Gap Analysis"
+        },
+        "priority": "Normal",
+        "recommendations": [
+          "Review the goal amount and 6.00% inflation assumption annually.",
+          "Maintain the required contribution and review progress at least annually."
+        ],
+        "sub_title": "Wealth Creation",
+        "summary": {
+          "Goal Name": "Wealth Creation",
+          "Goal Type": "Long-Term Goal",
+          "Target Amount / Today's Cost": "₹1,00,00,000",
+          "Target Horizon": "20 Years",
+          "Timeline": "20 Years"
+        },
+        "summary_title": "Goal Summary",
+        "table": [
+          {
+            "Future Corpus Needed": "₹3,20,71,355",
+            "Goal": "Wealth Creation",
+            "Goal Type": "Long-Term Goal",
+            "Lumpsum Needed Today": "₹33,24,734",
+            "Monthly Saving / SIP Required": "₹32,099",
+            "Years / Months Left": "20 Years"
+          }
+        ],
+        "title": "Wealth Creation",
+        "type": "long"
+      }
+    ],
+    "score": {
+      "label": "High",
+      "value": 81
+    },
+    "summary": {
+      "points": [
+        "Total monthly income is ₹1,00,000, giving this report its main cashflow base.",
+        "Monthly expenses are ₹35,000 and monthly savings are ₹55,000, and remaining funds are ₹10,000.",
+        "Current position is assessed as High.",
+        "14 selected goal(s) are calculated by the Tejas Planning Engine using the applicable goal assumptions.",
+        "Savings ratio is 55.0% and expense ratio is 35.0% of monthly income."
+      ],
+      "title": "Customer Financial Snapshot"
+    }
+  },
+  "message": "Structured financial planner JSON generated successfully. PDF generation and email delivery started in the background.",
+  "response_type": "structured_json",
+  "success": true
+}
